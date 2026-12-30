@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="AWS Organizations guardrails flow from the management account to every member account" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>AWS Organizations and SCP guardrails</title>
+<desc>aws organizations multi account landing zone scp guardrails governance cost</desc>
+<style>
+@keyframes ld7a{0%{opacity:1;transform:none}8%{transform:translate(0,39px)}20%{transform:translate(-144px,39px)}28%{transform:translate(-144px,90px)}36%{transform:translate(-144px,130px)}42%{transform:translate(-182px,130px)}50%{opacity:1;transform:translate(-182px,170px)}53%,100%{opacity:0;transform:translate(-182px,170px)}}
+@keyframes ld7b{0%{opacity:1;transform:none}8%{transform:translate(0,39px)}20%{transform:translate(-144px,39px)}28%{transform:translate(-144px,90px)}36%{transform:translate(-144px,130px)}42%{transform:translate(-106px,130px)}50%{opacity:1;transform:translate(-106px,170px)}53%,100%{opacity:0;transform:translate(-106px,170px)}}
+@keyframes ld7c{0%{opacity:1;transform:none}8%{transform:translate(0,39px)}20%{transform:translate(0px,39px)}28%{transform:translate(0px,90px)}36%{transform:translate(0px,130px)}42%{transform:translate(-38px,130px)}50%{opacity:1;transform:translate(-38px,170px)}53%,100%{opacity:0;transform:translate(-38px,170px)}}
+@keyframes ld7d{0%{opacity:1;transform:none}8%{transform:translate(0,39px)}20%{transform:translate(0px,39px)}28%{transform:translate(0px,90px)}36%{transform:translate(0px,130px)}42%{transform:translate(38px,130px)}50%{opacity:1;transform:translate(38px,170px)}53%,100%{opacity:0;transform:translate(38px,170px)}}
+@keyframes ld7e{0%{opacity:1;transform:none}8%{transform:translate(0,39px)}20%{transform:translate(144px,39px)}28%{transform:translate(144px,90px)}36%{transform:translate(144px,130px)}42%{transform:translate(106px,130px)}50%{opacity:1;transform:translate(106px,170px)}53%,100%{opacity:0;transform:translate(106px,170px)}}
+@keyframes ld7f{0%{opacity:1;transform:none}8%{transform:translate(0,39px)}20%{transform:translate(144px,39px)}28%{transform:translate(144px,90px)}36%{transform:translate(144px,130px)}42%{transform:translate(182px,130px)}50%{opacity:1;transform:translate(182px,170px)}53%,100%{opacity:0;transform:translate(182px,170px)}}
+@keyframes ld7g{0%,51%{opacity:0}53%,95%{opacity:1}97%,100%{opacity:0}}
+@keyframes ld7h{0%,51%{opacity:0}53%,95%{opacity:1}97%,100%{opacity:0}}
+</style>
+<path d="M240,62V101H96V140" fill="none" stroke="#167f86" stroke-width="2"/>
+<path d="M240,62V101H240V140" fill="none" stroke="#167f86" stroke-width="2"/>
+<path d="M240,62V101H384V140" fill="none" stroke="#167f86" stroke-width="2"/>
+<path d="M96,152V192H58V232" fill="none" stroke="#167f86" stroke-width="2"/>
+<path d="M96,152V192H134V232" fill="none" stroke="#167f86" stroke-width="2"/>
+<path d="M240,152V192H202V232" fill="none" stroke="#167f86" stroke-width="2"/>
+<path d="M240,152V192H278V232" fill="none" stroke="#167f86" stroke-width="2"/>
+<path d="M384,152V192H346V232" fill="none" stroke="#167f86" stroke-width="2"/>
+<path d="M384,152V192H422V232" fill="none" stroke="#167f86" stroke-width="2"/>
+<g style="animation:ld7a 7s linear 0s infinite" opacity="0">
+<circle cx="240" cy="62" r="5.5" fill="#ffba5c"/></g>
+<g style="animation:ld7b 7s linear 0s infinite" opacity="0">
+<circle cx="240" cy="62" r="5.5" fill="#ffba5c"/></g>
+<g style="animation:ld7c 7s linear 0s infinite" opacity="0">
+<circle cx="240" cy="62" r="5.5" fill="#ffba5c"/></g>
+<g style="animation:ld7d 7s linear 0s infinite" opacity="0">
+<circle cx="240" cy="62" r="5.5" fill="#ffba5c"/></g>
+<g style="animation:ld7e 7s linear 0s infinite" opacity="0">
+<circle cx="240" cy="62" r="5.5" fill="#ffba5c"/></g>
+<g style="animation:ld7f 7s linear 0s infinite" opacity="0">
+<circle cx="240" cy="62" r="5.5" fill="#ffba5c"/></g>
+<polygon points="224.4,45 240,54 240,36 224.4,27" fill="#3c6f9d"/>
+<polygon points="255.6,45 240,54 240,36 255.6,27" fill="#2c5074"/>
+<polygon points="240,18 255.6,27 240,36 224.4,27" fill="#5db0f2"/>
+<text x="262" y="48" text-anchor="start" font-size="15" fill="#e9eefb">Management account</text>
+<polygon points="80.4,135 96,144 96,126 80.4,117" fill="#179096"/>
+<polygon points="111.6,135 96,144 96,126 111.6,117" fill="#146670"/>
+<polygon points="96,108 111.6,117 96,126 80.4,117" fill="#1de9e6"/>
+<text x="118" y="140" text-anchor="start" font-size="14" fill="#e9eefb">Security</text>
+<polygon points="224.4,135 240,144 240,126 224.4,117" fill="#179096"/>
+<polygon points="255.6,135 240,144 240,126 255.6,117" fill="#146670"/>
+<polygon points="240,108 255.6,117 240,126 224.4,117" fill="#1de9e6"/>
+<text x="262" y="140" text-anchor="start" font-size="14" fill="#e9eefb">Workloads</text>
+<polygon points="368.4,135 384,144 384,126 368.4,117" fill="#179096"/>
+<polygon points="399.6,135 384,144 384,126 399.6,117" fill="#146670"/>
+<polygon points="384,108 399.6,117 384,126 368.4,117" fill="#1de9e6"/>
+<text x="406" y="140" text-anchor="start" font-size="14" fill="#e9eefb">Sandbox</text>
+<polygon points="42.4,231 58,240 58,222 42.4,213" fill="#15747d"/>
+<polygon points="73.6,231 58,240 58,222 73.6,213" fill="#125560"/>
+<polygon points="58,204 73.6,213 58,222 42.4,213" fill="#18a9ad"/>
+<polygon points="118.4,231 134,240 134,222 118.4,213" fill="#15747d"/>
+<polygon points="149.6,231 134,240 134,222 149.6,213" fill="#125560"/>
+<polygon points="134,204 149.6,213 134,222 118.4,213" fill="#18a9ad"/>
+<polygon points="186.4,231 202,240 202,222 186.4,213" fill="#15747d"/>
+<polygon points="217.6,231 202,240 202,222 217.6,213" fill="#125560"/>
+<polygon points="202,204 217.6,213 202,222 186.4,213" fill="#18a9ad"/>
+<polygon points="262.4,231 278,240 278,222 262.4,213" fill="#15747d"/>
+<polygon points="293.6,231 278,240 278,222 293.6,213" fill="#125560"/>
+<polygon points="278,204 293.6,213 278,222 262.4,213" fill="#18a9ad"/>
+<polygon points="330.4,231 346,240 346,222 330.4,213" fill="#15747d"/>
+<polygon points="361.6,231 346,240 346,222 361.6,213" fill="#125560"/>
+<polygon points="346,204 361.6,213 346,222 330.4,213" fill="#18a9ad"/>
+<polygon points="406.4,231 422,240 422,222 406.4,213" fill="#15747d"/>
+<polygon points="437.6,231 422,240 422,222 437.6,213" fill="#125560"/>
+<polygon points="422,204 437.6,213 422,222 406.4,213" fill="#18a9ad"/>
+<g style="animation:ld7g 7s linear 0s infinite">
+<path d="M58,195l27,15v31l-27,15l-27,-15v-31z" fill="none" stroke="#ffba5c" stroke-width="2.5"/>
+<path d="M134,195l27,15v31l-27,15l-27,-15v-31z" fill="none" stroke="#ffba5c" stroke-width="2.5"/>
+<path d="M202,195l27,15v31l-27,15l-27,-15v-31z" fill="none" stroke="#ffba5c" stroke-width="2.5"/>
+<path d="M278,195l27,15v31l-27,15l-27,-15v-31z" fill="none" stroke="#ffba5c" stroke-width="2.5"/>
+<path d="M346,195l27,15v31l-27,15l-27,-15v-31z" fill="none" stroke="#ffba5c" stroke-width="2.5"/>
+<path d="M422,195l27,15v31l-27,15l-27,-15v-31z" fill="none" stroke="#ffba5c" stroke-width="2.5"/></g>
+<g style="animation:ld7h 7s linear 0s infinite">
+<text x="240" y="290" text-anchor="middle" font-size="15" fill="#ffba5c">SCP guardrails applied</text></g>
+</svg>

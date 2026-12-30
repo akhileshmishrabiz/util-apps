@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Two teams share one GPU on Kubernetes and its use climbs to full" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>Two teams share one GPU</title>
+<desc>gpu scheduling time slicing kueue nvidia kserve serving model</desc>
+<style>
+@keyframes ld24a{0%,8%{opacity:0;transform:translate(0px,-90px)}15%,94%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld24b{0%,21%{opacity:0;transform:translate(0px,-90px)}28%,94%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld24c{0%,34%{opacity:0;transform:translate(0px,-90px)}41%,94%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld24d{0%,47%{opacity:0;transform:translate(0px,-90px)}54%,94%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld24e{0%,15%{opacity:0}17%,95%{opacity:1}97%,100%{opacity:0}}
+@keyframes ld24f{0%,28%{opacity:0}30%,95%{opacity:1}97%,100%{opacity:0}}
+@keyframes ld24g{0%,41%{opacity:0}43%,95%{opacity:1}97%,100%{opacity:0}}
+@keyframes ld24h{0%,54%{opacity:0}56%,95%{opacity:1}97%,100%{opacity:0}}
+</style>
+<polygon points="34.9,182 196,275 196,260 34.9,167" fill="#603e58"/>
+<polygon points="357.1,182 196,275 196,260 357.1,167" fill="#35293e"/>
+<polygon points="196,74 357.1,167 196,260 34.9,167" fill="#4d354d"/>
+<polygon points="196,87.5 259.7,124.2 196,161 132.3,124.2" fill="#5b3c55" stroke="#ab6485" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polygon points="270,130.2 333.7,167 270,203.8 206.4,167" fill="#5b3c55" stroke="#ab6485" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polygon points="122,130.2 185.6,167 122,203.8 58.3,167" fill="#5b3c55" stroke="#ab6485" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polygon points="196,173 259.7,209.8 196,246.5 132.3,209.8" fill="#5b3c55" stroke="#ab6485" stroke-width="1.5" stroke-dasharray="5 5"/>
+<g style="animation:ld24a 8s ease-in-out 0s infinite">
+<polygon points="157,123.5 196,146 196,110 157,87.5" fill="#179096"/>
+<polygon points="235,123.5 196,146 196,110 235,87.5" fill="#146670"/>
+<polygon points="196,65 235,87.5 196,110 157,87.5" fill="#1de9e6"/></g>
+<g style="animation:ld24b 8s ease-in-out 0s infinite">
+<polygon points="231.1,166.2 270,188.8 270,152.8 231.1,130.2" fill="#9a7546"/>
+<polygon points="309,166.2 270,188.8 270,152.8 309,130.2" fill="#6a543b"/>
+<polygon points="270,107.8 309,130.2 270,152.8 231.1,130.2" fill="#ffba5c"/></g>
+<g style="animation:ld24c 8s ease-in-out 0s infinite">
+<polygon points="83,166.2 122,188.8 122,152.8 83,130.2" fill="#9a7546"/>
+<polygon points="160.9,166.2 122,188.8 122,152.8 160.9,130.2" fill="#6a543b"/>
+<polygon points="122,107.8 160.9,130.2 122,152.8 83,130.2" fill="#ffba5c"/></g>
+<g style="animation:ld24d 8s ease-in-out 0s infinite">
+<polygon points="157,209 196,231.5 196,195.5 157,173" fill="#179096"/>
+<polygon points="235,209 196,231.5 196,195.5 235,173" fill="#146670"/>
+<polygon points="196,150.5 235,173 196,195.5 157,173" fill="#1de9e6"/></g>
+<path d="M404,58h34v170h-34z" fill="#3e2d44"/>
+<g style="animation:ld24e 8s linear 0s infinite">
+<path d="M404,188.0h34v40h-34z" fill="#ff8fb8"/></g>
+<g style="animation:ld24f 8s linear 0s infinite">
+<path d="M404,145.5h34v40h-34z" fill="#ff8fb8"/></g>
+<g style="animation:ld24g 8s linear 0s infinite">
+<path d="M404,103.0h34v40h-34z" fill="#ff8fb8"/></g>
+<g style="animation:ld24h 8s linear 0s infinite">
+<path d="M404,60.5h34v40h-34z" fill="#ff8fb8"/></g>
+<text x="421" y="46" text-anchor="middle" font-size="14.5" fill="#e9eefb">GPU use</text>
+<text x="24" y="284" text-anchor="start" font-size="16" fill="#e9eefb">1 GPU</text>
+<text x="92" y="284" text-anchor="start" font-size="16" fill="#1de9e6">Team A</text>
+<text x="166" y="284" text-anchor="start" font-size="16" fill="#ffba5c">Team B</text>
+</svg>

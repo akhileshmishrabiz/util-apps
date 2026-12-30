@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="An AI agent calls kubectl, AWS, runbooks and metrics tools through MCP" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>AI agent calls its tools</title>
+<desc>ai agent agents mcp tools strands kubectl</desc>
+<style>
+@keyframes ld27a{0%,6%{opacity:0;transform:none}8%{opacity:1;transform:none}15%,17%{opacity:1;transform:translate(-44.2px,-25.5px)}24%{opacity:1;transform:none}26%,100%{opacity:0;transform:none}}
+@keyframes ld27b{0%,29%{opacity:0;transform:none}31%{opacity:1;transform:none}38%,40%{opacity:1;transform:translate(44.2px,-25.5px)}47%{opacity:1;transform:none}49%,100%{opacity:0;transform:none}}
+@keyframes ld27c{0%,52%{opacity:0;transform:none}54%{opacity:1;transform:none}61%,63%{opacity:1;transform:translate(-44.2px,25.5px)}70%{opacity:1;transform:none}72%,100%{opacity:0;transform:none}}
+@keyframes ld27d{0%,75%{opacity:0;transform:none}77%{opacity:1;transform:none}84%,86%{opacity:1;transform:translate(44.2px,25.5px)}93%{opacity:1;transform:none}95%,100%{opacity:0;transform:none}}
+@keyframes ld27e{0%,100%{transform:none}50%{transform:translateY(-8px)}}
+</style>
+<polygon points="58.1,166 240,271 240,262 58.1,157" fill="#474370"/>
+<polygon points="421.9,166 240,271 240,262 421.9,157" fill="#292b4a"/>
+<polygon points="240,52 421.9,157 240,262 58.1,157" fill="#3a385f"/>
+<polyline points="240,156.4 176.3,119.7" fill="none" stroke="#218467" stroke-width="2" stroke-dasharray="5 5"/>
+<polyline points="240,156.4 303.7,119.7" fill="none" stroke="#4582b5" stroke-width="2" stroke-dasharray="5 5"/>
+<polyline points="240,156.4 176.3,193.2" fill="none" stroke="#5cae95" stroke-width="2" stroke-dasharray="5 5"/>
+<polyline points="240,156.4 303.7,193.2" fill="none" stroke="#b7884c" stroke-width="2" stroke-dasharray="5 5"/>
+<polygon points="147.8,120.3 176.3,136.8 176.3,103.8 147.8,87.3" fill="#1e715c"/>
+<polygon points="204.9,120.3 176.3,136.8 176.3,103.8 204.9,87.3" fill="#18514a"/>
+<polygon points="176.3,70.8 204.9,87.3 176.3,103.8 147.8,87.3" fill="#29b382"/>
+<polygon points="275.1,120.3 303.7,136.8 303.7,103.8 275.1,87.3" fill="#3c6f9d"/>
+<polygon points="332.2,120.3 303.7,136.8 303.7,103.8 332.2,87.3" fill="#2c5074"/>
+<polygon points="303.7,70.8 332.2,87.3 303.7,103.8 275.1,87.3" fill="#5db0f2"/>
+<g style="animation:ld27a 9s ease-in-out 0s infinite">
+<polygon points="227,154 240,161.5 240,146.5 227,139" fill="#1e715c"/>
+<polygon points="253,154 240,161.5 240,146.5 253,139" fill="#18514a"/>
+<polygon points="240,131.5 253,139 240,146.5 227,139" fill="#29b382"/></g>
+<g style="animation:ld27b 9s ease-in-out 0s infinite" opacity="0">
+<polygon points="227,154 240,161.5 240,146.5 227,139" fill="#3c6f9d"/>
+<polygon points="253,154 240,161.5 240,146.5 253,139" fill="#2c5074"/>
+<polygon points="240,131.5 253,139 240,146.5 227,139" fill="#5db0f2"/></g>
+<g style="animation:ld27c 9s ease-in-out 0s infinite" opacity="0">
+<polygon points="227,154 240,161.5 240,146.5 227,139" fill="#4f9482"/>
+<polygon points="253,154 240,161.5 240,146.5 253,139" fill="#396863"/>
+<polygon points="240,131.5 253,139 240,146.5 227,139" fill="#7ef0c4"/></g>
+<g style="animation:ld27d 9s ease-in-out 0s infinite" opacity="0">
+<polygon points="227,154 240,161.5 240,146.5 227,139" fill="#9a7546"/>
+<polygon points="253,154 240,161.5 240,146.5 253,139" fill="#6a543b"/>
+<polygon points="240,131.5 253,139 240,146.5 227,139" fill="#ffba5c"/></g>
+<g style="animation:ld27e 3s ease-in-out 0s infinite">
+<polygon points="240,43.5 215.3,67.8 215.3,96.2" fill="#a28ce5"/>
+<polygon points="240,43.5 264.7,96.2 264.7,67.8" fill="#8474be"/>
+<polygon points="240,43.5 215.3,96.2 264.7,96.2" fill="#b69cff"/>
+<polygon points="240,120.5 264.7,96.2 215.3,96.2" fill="#625893"/></g>
+<polygon points="147.8,193.8 176.3,210.2 176.3,177.2 147.8,160.8" fill="#4f9482"/>
+<polygon points="204.9,193.8 176.3,210.2 176.3,177.2 204.9,160.8" fill="#396863"/>
+<polygon points="176.3,144.3 204.9,160.8 176.3,177.2 147.8,160.8" fill="#7ef0c4"/>
+<polygon points="275.1,193.8 303.7,210.2 303.7,177.2 275.1,160.8" fill="#9a7546"/>
+<polygon points="332.2,193.8 303.7,210.2 303.7,177.2 332.2,160.8" fill="#6a543b"/>
+<polygon points="303.7,144.3 332.2,160.8 303.7,177.2 275.1,160.8" fill="#ffba5c"/>
+<text x="132.3" y="94.2" text-anchor="end" font-size="15" fill="#29b382">kubectl</text>
+<text x="347.7" y="94.2" text-anchor="start" font-size="15" fill="#5db0f2">AWS</text>
+<text x="132.3" y="223.8" text-anchor="end" font-size="15" fill="#7ef0c4">Runbooks</text>
+<text x="347.7" y="223.8" text-anchor="start" font-size="15" fill="#ffba5c">Metrics</text>
+<text x="240" y="30" text-anchor="middle" font-size="16" fill="#e9eefb">Agent</text>
+</svg>

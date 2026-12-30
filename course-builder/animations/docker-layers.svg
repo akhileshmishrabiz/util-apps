@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Docker image layers stack up into a container" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>Docker image layers</title>
+<desc>docker container containerization image layers dockerfile compose</desc>
+<style>
+@keyframes ld3a{0%,4%{opacity:0;transform:translate(0px,-108.8px)}11%,93%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld3b{0%,19%{opacity:0;transform:translate(0px,-108.8px)}26%,93%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld3c{0%,34%{opacity:0;transform:translate(0px,-108.8px)}41%,93%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld3d{0%,49%{opacity:0;transform:translate(0px,-108.8px)}56%,93%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld3e{0%,68%{opacity:0}70%,93%{opacity:1}95%,100%{opacity:0}}
+</style>
+<g style="animation:ld3a 7s ease-in-out 0s infinite">
+<polygon points="51.2,194.3 166,260.6 166,244.3 51.2,178" fill="#15777f"/>
+<polygon points="280.8,194.3 166,260.6 166,244.3 280.8,178" fill="#12535f"/>
+<polygon points="166,111.7 280.8,178 166,244.3 51.2,178" fill="#189fa3"/>
+<path d="M286.8,186.1H304.8" stroke="#1de9e6" stroke-width="1.5"/>
+<text x="310.8" y="191.1" text-anchor="start" font-size="15" fill="#e9eefb">FROM python</text></g>
+<g style="animation:ld3b 7s ease-in-out 0s infinite">
+<polygon points="51.2,173.2 166,239.5 166,223.2 51.2,156.9" fill="#168289"/>
+<polygon points="280.8,173.2 166,239.5 166,223.2 280.8,156.9" fill="#135b66"/>
+<polygon points="166,90.6 280.8,156.9 166,223.2 51.2,156.9" fill="#1abfc0"/>
+<path d="M286.8,165.1H304.8" stroke="#1de9e6" stroke-width="1.5"/>
+<text x="310.8" y="170.1" text-anchor="start" font-size="15" fill="#e9eefb">RUN pip install</text></g>
+<g style="animation:ld3c 7s ease-in-out 0s infinite">
+<polygon points="51.2,152.1 166,218.4 166,202.1 51.2,135.8" fill="#168a91"/>
+<polygon points="280.8,152.1 166,218.4 166,202.1 280.8,135.8" fill="#13616c"/>
+<polygon points="166,69.5 280.8,135.8 166,202.1 51.2,135.8" fill="#1cd8d7"/>
+<path d="M286.8,144H304.8" stroke="#1de9e6" stroke-width="1.5"/>
+<text x="310.8" y="149" text-anchor="start" font-size="15" fill="#e9eefb">COPY app</text></g>
+<g style="animation:ld3d 7s ease-in-out 0s infinite">
+<polygon points="51.2,131.1 166,197.4 166,181 51.2,114.7" fill="#179096"/>
+<polygon points="280.8,131.1 166,197.4 166,181 280.8,114.7" fill="#146670"/>
+<polygon points="166,48.4 280.8,114.7 166,181 51.2,114.7" fill="#1de9e6"/>
+<path d="M286.8,122.9H304.8" stroke="#1de9e6" stroke-width="1.5"/>
+<text x="310.8" y="127.9" text-anchor="start" font-size="15" fill="#e9eefb">CMD gunicorn</text></g>
+<g style="animation:ld3e 7s linear 0s infinite">
+<polyline points="30.6,197.7 166,275.9 301.4,197.7 301.4,104.2 166,26 30.6,104.2 30.6,197.7" fill="none" stroke="#19b4b6" stroke-width="1.5" stroke-dasharray="4 4"/>
+<polyline points="30.6,104.2 166,182.4 301.4,104.2" fill="none" stroke="#19b4b6" stroke-width="1.5" stroke-dasharray="4 4"/>
+<polyline points="166,182.4 166,275.9" fill="none" stroke="#19b4b6" stroke-width="1.5" stroke-dasharray="4 4"/></g>
+</svg>

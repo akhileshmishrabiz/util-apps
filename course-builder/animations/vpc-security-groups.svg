@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Allowed traffic reaches a private database in an AWS VPC while blocked traffic stops at the security group" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>VPC and security groups</title>
+<desc>aws vpc network networking subnet security group compute ec2 foundations</desc>
+<style>
+@keyframes ld1a{0%{opacity:0;transform:none}8%{opacity:1;transform:none}40%,50%{opacity:1;transform:translate(103.6px,-59.8px)}80%{opacity:1;transform:translate(157.6px,-91px)}90%,100%{opacity:0;transform:translate(157.6px,-91px)}}
+@keyframes ld1b{0%,20%{opacity:0;transform:none}26%{opacity:1;transform:none}55%{opacity:1;transform:translate(128.3px,-74.1px)}66%{opacity:1;transform:translate(90.1px,-70.2px)}78%{opacity:1;transform:translate(63px,-36.4px)}86%,100%{opacity:0;transform:translate(54px,-31.2px)}}
+</style>
+<polygon points="100.4,162.8 303,279.8 303,272 100.4,155" fill="#294a6c"/>
+<polygon points="460.6,188.8 303,279.8 303,272 460.6,181" fill="#1b2e47"/>
+<polygon points="258,64 460.6,181 303,272 100.4,155" fill="#233d5c"/>
+<polygon points="260.3,75.7 440.4,179.7 377.3,216.1 197.2,112.1" fill="#1e3450" stroke="#417aab" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polygon points="179.2,122.5 359.3,226.5 300.8,260.3 120.7,156.3" fill="#264464" stroke="#417aab" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polygon points="237.7,109.5 262.5,123.8 262.5,97.8 237.7,83.5" fill="#3c6f9d"/>
+<polygon points="287.3,109.5 262.5,123.8 262.5,97.8 287.3,83.5" fill="#2c5074"/>
+<polygon points="262.5,69.2 287.3,83.5 262.5,97.8 237.7,83.5" fill="#5db0f2"/>
+<path d="M297.3,113.4V147.2A23.8,13.7 0 0 0 344.8,147.2V113.4Z" fill="#36628c"/>
+<path d="M297.3,124.7A23.8,13.7 0 0 0 344.8,124.7" fill="none" stroke="#5199d4" stroke-width="2"/>
+<path d="M297.3,135.9A23.8,13.7 0 0 0 344.8,135.9" fill="none" stroke="#5199d4" stroke-width="2"/>
+<ellipse cx="321" cy="113.4" rx="23.8" ry="13.7" fill="#5db0f2"/>
+<polygon points="357.1,178.4 381.8,192.7 381.8,166.7 357.1,152.4" fill="#3c6f9d"/>
+<polygon points="406.6,178.4 381.8,192.7 381.8,166.7 406.6,152.4" fill="#2c5074"/>
+<polygon points="381.8,138.1 406.6,152.4 381.8,166.7 357.1,152.4" fill="#5db0f2"/>
+<polygon points="185.9,118.6 264.8,164.1 264.8,140.7 185.9,95.2" fill="#7f3932"/>
+<polygon points="270.4,160.9 264.8,164.1 264.8,140.7 270.4,137.5" fill="#522b2e"/>
+<polygon points="191.6,91.9 270.4,137.5 264.8,140.7 185.9,95.2" fill="#ce523b"/>
+<polygon points="291.8,179.7 366.1,222.6 366.1,199.2 291.8,156.3" fill="#7f3932"/>
+<polygon points="371.7,219.3 366.1,222.6 366.1,199.2 371.7,195.9" fill="#522b2e"/>
+<polygon points="297.4,153 371.7,195.9 366.1,199.2 291.8,156.3" fill="#ce523b"/>
+<polygon points="163.4,160.2 188.2,174.5 188.2,145.9 163.4,131.6" fill="#396a97"/>
+<polygon points="213,160.2 188.2,174.5 188.2,145.9 213,131.6" fill="#2a4b6e"/>
+<polygon points="188.2,117.3 213,131.6 188.2,145.9 163.4,131.6" fill="#55a0de"/>
+<g style="animation:ld1a 5s ease-in-out 0s infinite">
+<polygon points="128.5,249.2 139.8,255.8 139.8,242.8 128.5,236.2" fill="#4f9482"/>
+<polygon points="151,249.2 139.8,255.8 139.8,242.8 151,236.2" fill="#396863"/>
+<polygon points="139.8,229.8 151,236.2 139.8,242.8 128.5,236.2" fill="#7ef0c4"/></g>
+<polygon points="282.8,229.1 307.5,243.4 307.5,214.8 282.8,200.5" fill="#396a97"/>
+<polygon points="332.3,229.1 307.5,243.4 307.5,214.8 332.3,200.5" fill="#2a4b6e"/>
+<polygon points="307.5,186.2 332.3,200.5 307.5,214.8 282.8,200.5" fill="#55a0de"/>
+<g style="animation:ld1b 5s ease-out 0s infinite" opacity="0">
+<polygon points="163.4,269.4 174.7,275.9 174.7,262.9 163.4,256.4" fill="#913f34"/>
+<polygon points="185.9,269.4 174.7,275.9 174.7,262.9 185.9,256.4" fill="#643030"/>
+<polygon points="174.7,249.9 185.9,256.4 174.7,262.9 163.4,256.4" fill="#f05d3e"/></g>
+<text x="180" y="86" text-anchor="end" font-size="14" fill="#5db0f2">Private subnet</text>
+<text x="118" y="126" text-anchor="end" font-size="14" fill="#5db0f2">Public subnet</text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="A trace shows every LLM call and tool call of an AI agent run" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>Trace of an agent run</title>
+<desc>agent trace tracing langfuse tokens cost llm observability agentcore agentic running</desc>
+<style>
+@keyframes ld28a{0%,4%{transform:scaleX(0)}92%,95%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes ld28b{0%,8%{transform:scaleX(0)}24%,95%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes ld28c{0%,26%{transform:scaleX(0)}38%,95%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes ld28d{0%,40%{transform:scaleX(0)}52%,95%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes ld28e{0%,54%{transform:scaleX(0)}62%,95%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes ld28f{0%,64%{transform:scaleX(0)}80%,95%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes ld28g{0%,8%{opacity:0}9%,40%{opacity:1}41%,100%{opacity:0}}
+@keyframes ld28h{0%,40%{opacity:0}41%,64%{opacity:1}65%,100%{opacity:0}}
+@keyframes ld28i{0%,64%{opacity:0}65%,95%{opacity:1}96%,100%{opacity:0}}
+@keyframes ld28j{0%,82%{opacity:0}84%,95%{opacity:1}97%,100%{opacity:0}}
+</style>
+<text x="24" y="48" text-anchor="start" font-size="14.5" fill="#e9eefb">agent run</text>
+<path d="M124,43h340" stroke="#303052" stroke-width="2"/>
+<g style="animation:ld28a 8s linear 0s infinite;transform-origin:124px 0">
+<path d="M124,30h340v26h-340z" fill="#b69cff"/></g>
+<text x="24" y="86" text-anchor="start" font-size="14.5" fill="#1cd4d3">LLM call</text>
+<path d="M124,81h340" stroke="#303052" stroke-width="2"/>
+<g style="animation:ld28b 8s linear 0s infinite;transform-origin:124px 0">
+<path d="M124,68h84v26h-84z" fill="#1de9e6"/></g>
+<text x="24" y="124" text-anchor="start" font-size="14.5" fill="#26a379">kubectl</text>
+<path d="M124,119h340" stroke="#303052" stroke-width="2"/>
+<g style="animation:ld28c 8s linear 0s infinite;transform-origin:208px 0">
+<path d="M208,106h62v26h-62z" fill="#29b382"/></g>
+<text x="24" y="162" text-anchor="start" font-size="14.5" fill="#1cd4d3">LLM call</text>
+<path d="M124,157h340" stroke="#303052" stroke-width="2"/>
+<g style="animation:ld28d 8s linear 0s infinite;transform-origin:270px 0">
+<path d="M270,144h70v26h-70z" fill="#1de9e6"/></g>
+<text x="24" y="200" text-anchor="start" font-size="14.5" fill="#e7aa57">runbook</text>
+<path d="M124,195h340" stroke="#303052" stroke-width="2"/>
+<g style="animation:ld28e 8s linear 0s infinite;transform-origin:340px 0">
+<path d="M340,182h40v26h-40z" fill="#ffba5c"/></g>
+<text x="24" y="238" text-anchor="start" font-size="14.5" fill="#1cd4d3">LLM call</text>
+<path d="M124,233h340" stroke="#303052" stroke-width="2"/>
+<g style="animation:ld28f 8s linear 0s infinite;transform-origin:380px 0">
+<path d="M380,220h84v26h-84z" fill="#1de9e6"/></g>
+<text x="24" y="284" text-anchor="start" font-size="16" fill="#9481d4">Tokens</text>
+<g style="animation:ld28g 8s linear 0s infinite" opacity="0">
+<text x="96" y="284" text-anchor="start" font-size="16" fill="#e9eefb">1,240</text></g>
+<g style="animation:ld28h 8s linear 0s infinite" opacity="0">
+<text x="96" y="284" text-anchor="start" font-size="16" fill="#e9eefb">2,910</text></g>
+<g style="animation:ld28i 8s linear 0s infinite" opacity="0">
+<text x="96" y="284" text-anchor="start" font-size="16" fill="#e9eefb">4,380</text></g>
+<g style="animation:ld28j 8s linear 0s infinite">
+<text x="464" y="284" text-anchor="end" font-size="16" fill="#29b382">Every step traced</text></g>
+</svg>

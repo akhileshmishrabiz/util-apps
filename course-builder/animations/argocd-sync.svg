@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="ArgoCD detects drift from Git and syncs the cluster back" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>ArgoCD finds drift and syncs</title>
+<desc>gitops argocd argo sync drift helm eks</desc>
+<style>
+@keyframes ld13a{0%{transform:scale(1);opacity:1}60%,100%{transform:scale(2.4);opacity:0}}
+@keyframes ld13b{0%,40%{transform:rotate(0)}64%,100%{transform:rotate(360deg)}}
+@keyframes ld13c{0%,10%{transform:none;opacity:1}20%,50%{transform:translate(9.7px,-19.6px);opacity:0}64%,100%{transform:none;opacity:1}}
+@keyframes ld13d{0%,10%{transform:none;opacity:0}20%,50%{transform:translate(9.7px,-19.6px);opacity:1}64%,100%{transform:none;opacity:0}}
+@keyframes ld13e{0%,16%{opacity:0}18%,60%{opacity:1}62%,100%{opacity:0}}
+@keyframes ld13f{0%,14%{opacity:1}16%,62%{opacity:0}64%,100%{opacity:1}}
+</style>
+<path d="M56,64V236" stroke="#1e745e" stroke-width="4"/>
+<path d="M56,206C96,196 96,150 56,136" fill="none" stroke="#ffba5c" stroke-width="4"/>
+<circle cx="56" cy="76" r="9" fill="#29b382"/>
+<circle cx="56" cy="136" r="9" fill="#29b382"/>
+<circle cx="56" cy="206" r="9" fill="#29b382"/>
+<circle cx="86" cy="171" r="9" fill="#ffba5c"/>
+<text x="56" y="268" text-anchor="middle" font-size="15" fill="#e9eefb">Git</text>
+<g style="animation:ld13a 2.5s ease-out 0s infinite;transform-origin:56px 76px" opacity="0">
+<circle cx="56" cy="76" r="9" fill="none" stroke="#29b382" stroke-width="3"/></g>
+<g style="animation:ld13b 6s ease-in-out 0s infinite;transform-origin:210px 150px">
+<path d="M168,150a42,42 0 0 1 75,-26M252,150a42,42 0 0 1 -75,26" fill="none" stroke="#29b382" stroke-width="7"/>
+<path d="M252,136l-2,-24l-20,16zM168,164l2,24l20,-16z" fill="#29b382"/></g>
+<text x="210" y="268" text-anchor="middle" font-size="15" fill="#e9eefb">ArgoCD</text>
+<polygon points="281,157.2 378,213.2 378,204.8 281,148.8" fill="#174b46"/>
+<polygon points="475,157.2 378,213.2 378,204.8 475,148.8" fill="#122e36"/>
+<polygon points="378,92.8 475,148.8 378,204.8 281,148.8" fill="#153e3f"/>
+<polygon points="347.7,121.5 378,139 378,111 347.7,93.5" fill="#1e715c"/>
+<polygon points="408.3,121.5 378,139 378,111 408.3,93.5" fill="#18514a"/>
+<polygon points="378,76 408.3,93.5 378,111 347.7,93.5" fill="#29b382"/>
+<polygon points="391.3,146.7 421.6,164.2 421.6,136.2 391.3,118.7" fill="#1e715c"/>
+<polygon points="452,146.7 421.6,164.2 421.6,136.2 452,118.7" fill="#18514a"/>
+<polygon points="421.6,101.2 452,118.7 421.6,136.2 391.3,118.7" fill="#29b382"/>
+<polygon points="304,146.7 334.4,164.2 334.4,136.2 304,118.7" fill="#1e715c"/>
+<polygon points="364.7,146.7 334.4,164.2 334.4,136.2 364.7,118.7" fill="#18514a"/>
+<polygon points="334.4,101.2 364.7,118.7 334.4,136.2 304,118.7" fill="#29b382"/>
+<g style="animation:ld13c 6s ease-in-out 0s infinite">
+<polygon points="347.7,171.9 378,189.4 378,161.4 347.7,143.9" fill="#1e715c"/>
+<polygon points="408.3,171.9 378,189.4 378,161.4 408.3,143.9" fill="#18514a"/>
+<polygon points="378,126.4 408.3,143.9 378,161.4 347.7,143.9" fill="#29b382"/></g>
+<g style="animation:ld13d 6s ease-in-out 0s infinite" opacity="0">
+<polygon points="347.7,171.9 378,189.4 378,161.4 347.7,143.9" fill="#913f34"/>
+<polygon points="408.3,171.9 378,189.4 378,161.4 408.3,143.9" fill="#643030"/>
+<polygon points="378,126.4 408.3,143.9 378,161.4 347.7,143.9" fill="#f05d3e"/></g>
+<g style="animation:ld13e 6s linear 0s infinite" opacity="0">
+<text x="378" y="44" text-anchor="middle" font-size="15" fill="#f05d3e">OutOfSync</text></g>
+<g style="animation:ld13f 6s linear 0s infinite">
+<text x="378" y="44" text-anchor="middle" font-size="15" fill="#7ef0c4">Synced</text></g>
+</svg>

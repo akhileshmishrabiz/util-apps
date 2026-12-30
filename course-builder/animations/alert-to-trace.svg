@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="A metric crosses its limit, an alert fires and a trace opens" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>From a metric to an alert to a trace</title>
+<desc>observability monitoring prometheus grafana loki alert trace opentelemetry metrics logs</desc>
+<style>
+@keyframes ld16z{0%{stroke-dashoffset:100}60%,92%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes ld16a{0%,36%{opacity:0;transform:scale(.3)}41%{opacity:1;transform:scale(1.25)}45%,92%{opacity:1;transform:scale(1)}100%{opacity:0}}
+@keyframes ld16b{0%,44%{transform:scaleX(0)}52%,94%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes ld16c{0%,49%{transform:scaleX(0)}57%,94%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes ld16d{0%,54%{transform:scaleX(0)}62%,94%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes ld16e{0%,59%{transform:scaleX(0)}67%,94%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes ld16f{0%,64%{transform:scaleX(0)}72%,94%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+@keyframes ld16g{0%,69%{transform:scaleX(0)}77%,94%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}
+</style>
+<g transform="matrix(1 -.18 0 1 0 44)">
+<rect x="30" y="34" width="252" height="176" fill="#2b292d" stroke="#ffba5c" stroke-width="2"/>
+<path d="M30,78H282" stroke="#564737"/>
+<path d="M30,122H282" stroke="#564737"/>
+<path d="M30,166H282" stroke="#564737"/>
+<path d="M30,92H282" stroke="#f05d3e" stroke-width="2" stroke-dasharray="7 6"/>
+<path d="M42,180L70,166L96,172L124,150L150,156L176,74L194,62L214,140L240,152L270,146" pathLength="100" fill="none" stroke="#ffba5c" stroke-width="4" stroke-linejoin="round" stroke-dasharray="100" style="animation:ld16z 6s linear infinite"/></g>
+<g style="animation:ld16a 6s ease-out 0s infinite;transform-origin:188px 34px">
+<circle cx="188" cy="34" r="17" fill="#f05d3e"/>
+<path d="M188,24v12M188,41v3" stroke="#fff" stroke-width="4"/></g>
+<g transform="matrix(1 .18 0 1 0 -58)">
+<rect x="300" y="34" width="156" height="176" fill="#2b292d" stroke="#ffba5c" stroke-width="2"/>
+<g style="animation:ld16b 6s ease-out 0s infinite;transform-origin:312px 0">
+<rect x="312" y="48" width="130" height="15" fill="#e7aa57"/></g>
+<g style="animation:ld16c 6s ease-out 0s infinite;transform-origin:318px 0">
+<rect x="318" y="74" width="54" height="15" fill="#1cd4d3"/></g>
+<g style="animation:ld16d 6s ease-out 0s infinite;transform-origin:334px 0">
+<rect x="334" y="100" width="96" height="15" fill="#26a379"/></g>
+<g style="animation:ld16e 6s ease-out 0s infinite;transform-origin:356px 0">
+<rect x="356" y="126" width="30" height="15" fill="#55a0de"/></g>
+<g style="animation:ld16f 6s ease-out 0s infinite;transform-origin:364px 0">
+<rect x="364" y="152" width="64" height="15" fill="#73dab4"/></g>
+<g style="animation:ld16g 6s ease-out 0s infinite;transform-origin:376px 0">
+<rect x="376" y="178" width="40" height="15" fill="#d9563c"/></g></g>
+<text x="150" y="280" text-anchor="middle" font-size="15" fill="#e9eefb">Metrics</text>
+<text x="378" y="280" text-anchor="middle" font-size="15" fill="#e9eefb">Trace</text>
+</svg>

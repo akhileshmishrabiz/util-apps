@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Falco scans running containers and isolates one that behaves suspiciously" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>Falco catches a runtime threat</title>
+<desc>falco runtime security threat kubernetes runners</desc>
+<style>
+@keyframes ld19a{0%{transform:rotate(0)}100%{transform:rotate(360deg)}}
+@keyframes ld19b{0%,12%{opacity:0}14%,96%{opacity:1}98%,100%{opacity:0}}
+@keyframes ld19c{0%,18%{opacity:0;transform:translate(0px,-67.5px)}28%,94%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes ld19d{0%,16%{opacity:0}18%,94%{opacity:1}96%,100%{opacity:0}}
+</style>
+<g transform="matrix(1 0 0 .577 240 158)">
+<circle r="172" fill="#302c2e" stroke="#b7884c" stroke-width="3"/>
+<circle r="112" fill="none" stroke="#6e573c" stroke-width="2"/>
+<circle r="54" fill="none" stroke="#6e573c" stroke-width="2"/>
+<g style="animation:ld19a 5s linear 0s infinite">
+<path d="M0,0L172,0A172,172 0 0 0 132,-110z" fill="#ffba5c" fill-opacity=".45"/>
+<path d="M0,0H172" stroke="#ffba5c" stroke-width="5"/></g></g>
+<polygon points="151.1,101.3 174.5,114.8 174.5,91.8 151.1,78.3" fill="#1e715c"/>
+<polygon points="197.9,101.3 174.5,114.8 174.5,91.8 197.9,78.3" fill="#18514a"/>
+<polygon points="174.5,64.8 197.9,78.3 174.5,91.8 151.1,78.3" fill="#29b382"/>
+<polygon points="272.7,106.7 296.1,120.2 296.1,97.2 272.7,83.8" fill="#1e715c"/>
+<polygon points="319.5,106.7 296.1,120.2 296.1,97.2 319.5,83.8" fill="#18514a"/>
+<polygon points="296.1,70.2 319.5,83.8 296.1,97.2 272.7,83.8" fill="#29b382"/>
+<polygon points="312.5,148.6 335.9,162.1 335.9,139.1 312.5,125.6" fill="#1e715c"/>
+<polygon points="359.2,148.6 335.9,162.1 335.9,139.1 359.2,125.6" fill="#18514a"/>
+<polygon points="335.9,112.1 359.2,125.6 335.9,139.1 312.5,125.6" fill="#29b382"/>
+<polygon points="123.1,155.3 146.5,168.8 146.5,145.9 123.1,132.4" fill="#1e715c"/>
+<polygon points="169.9,155.3 146.5,168.8 146.5,145.9 169.9,132.4" fill="#18514a"/>
+<polygon points="146.5,118.9 169.9,132.4 146.5,145.9 123.1,132.4" fill="#29b382"/>
+<polygon points="307.8,207.9 331.2,221.4 331.2,198.5 307.8,185" fill="#1e715c"/>
+<polygon points="354.6,207.9 331.2,221.4 331.2,198.5 354.6,185" fill="#18514a"/>
+<polygon points="331.2,171.5 354.6,185 331.2,198.5 307.8,185" fill="#29b382"/>
+<polygon points="216.6,158 240,171.5 240,148.6 216.6,135.1" fill="#1e715c"/>
+<polygon points="263.4,158 240,171.5 240,148.6 263.4,135.1" fill="#18514a"/>
+<polygon points="240,121.5 263.4,135.1 240,148.6 216.6,135.1" fill="#29b382"/>
+<polygon points="151.1,220.1 174.5,233.6 174.5,210.7 151.1,197.2" fill="#1e715c"/>
+<polygon points="197.9,220.1 174.5,233.6 174.5,210.7 197.9,197.2" fill="#18514a"/>
+<polygon points="174.5,183.7 197.9,197.2 174.5,210.7 151.1,197.2" fill="#29b382"/>
+<polygon points="221.3,225.5 244.7,239 244.7,216.1 221.3,202.6" fill="#1e715c"/>
+<polygon points="268.1,225.5 244.7,239 244.7,216.1 268.1,202.6" fill="#18514a"/>
+<polygon points="244.7,189.1 268.1,202.6 244.7,216.1 221.3,202.6" fill="#29b382"/>
+<g style="animation:ld19b 5s linear 0s infinite">
+<polygon points="221.3,225.5 244.7,239 244.7,216.1 221.3,202.6" fill="#913f34"/>
+<polygon points="268.1,225.5 244.7,239 244.7,216.1 268.1,202.6" fill="#643030"/>
+<polygon points="244.7,189.1 268.1,202.6 244.7,216.1 221.3,202.6" fill="#f05d3e"/></g>
+<g style="animation:ld19c 5s ease-in-out 0s infinite">
+<polyline points="207.3,225.5 244.7,247.1 282.1,225.5 282.1,185 244.7,163.4 207.3,185 207.3,225.5" fill="none" stroke="#b84b38" stroke-width="1.5" stroke-dasharray="4 4"/>
+<polyline points="207.3,185 244.7,206.6 282.1,185" fill="none" stroke="#b84b38" stroke-width="1.5" stroke-dasharray="4 4"/>
+<polyline points="244.7,206.6 244.7,247.1" fill="none" stroke="#b84b38" stroke-width="1.5" stroke-dasharray="4 4"/></g>
+<text x="24" y="36" text-anchor="start" font-size="17" fill="#e9eefb">Falco</text>
+<g style="animation:ld19d 5s linear 0s infinite">
+<text x="24" y="284" text-anchor="start" font-size="15" fill="#f05d3e">Shell opened in a container</text></g>
+</svg>

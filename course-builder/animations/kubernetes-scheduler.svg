@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="The Kubernetes scheduler places pods on nodes and replaces a lost pod" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>Kubernetes schedules pods</title>
+<desc>kubernetes k8s scheduler pods nodes fundamentals cluster kind</desc>
+<style>
+@keyframes ld11a{0%,6%{opacity:0;transform:translate(0px,-72px)}13%,94%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld11b{0%,14%{opacity:0;transform:translate(0px,-72px)}21%,52%{opacity:1;transform:none}58%,100%{opacity:0;transform:none}}
+@keyframes ld11c{0%,52%{opacity:0}54%,60%{opacity:1}62%,100%{opacity:0}}
+@keyframes ld11d{0%,22%{opacity:0;transform:translate(0px,-72px)}29%,94%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld11e{0%,30%{opacity:0;transform:translate(0px,-72px)}37%,94%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld11f{0%,38%{opacity:0;transform:translate(0px,-72px)}45%,94%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld11g{0%,66%{opacity:0;transform:translate(0px,-72px)}73%,94%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld11h{0%,64%{opacity:0}66%,94%{opacity:1}96%,100%{opacity:0}}
+</style>
+<polygon points="35.6,160.4 100,197.6 100,190.4 35.6,153.2" fill="#174b46"/>
+<polygon points="164.4,160.4 100,197.6 100,190.4 164.4,153.2" fill="#122e36"/>
+<polygon points="100,116 164.4,153.2 100,190.4 35.6,153.2" fill="#153e3f"/>
+<text x="50.7" y="197.2" text-anchor="middle" font-size="14" fill="#e9eefb">node-1</text>
+<polygon points="116.6,207.2 181.1,244.4 181.1,237.2 116.6,200" fill="#174b46"/>
+<polygon points="245.5,207.2 181.1,244.4 181.1,237.2 245.5,200" fill="#122e36"/>
+<polygon points="181.1,162.8 245.5,200 181.1,237.2 116.6,200" fill="#153e3f"/>
+<text x="131.8" y="244" text-anchor="middle" font-size="14" fill="#e9eefb">node-2</text>
+<polygon points="197.7,254 262.1,291.2 262.1,284 197.7,246.8" fill="#174b46"/>
+<polygon points="326.5,254 262.1,291.2 262.1,284 326.5,246.8" fill="#122e36"/>
+<polygon points="262.1,209.6 326.5,246.8 262.1,284 197.7,246.8" fill="#153e3f"/>
+<text x="212.9" y="290.8" text-anchor="middle" font-size="14" fill="#e9eefb">node-3</text>
+<g style="animation:ld11a 8s ease-in-out 0s infinite">
+<polygon points="78.2,138.2 97.9,149.6 97.9,129.2 78.2,117.8" fill="#1e715c"/>
+<polygon points="117.7,138.2 97.9,149.6 97.9,129.2 117.7,117.8" fill="#18514a"/>
+<polygon points="97.9,106.4 117.7,117.8 97.9,129.2 78.2,117.8" fill="#29b382"/></g>
+<g style="animation:ld11b 8s ease-in-out 0s infinite">
+<polygon points="159.2,185 179,196.4 179,176 159.2,164.6" fill="#1e715c"/>
+<polygon points="198.7,185 179,196.4 179,176 198.7,164.6" fill="#18514a"/>
+<polygon points="179,153.2 198.7,164.6 179,176 159.2,164.6" fill="#29b382"/></g>
+<g style="animation:ld11c 8s linear 0s infinite" opacity="0">
+<polygon points="159.2,185 179,196.4 179,176 159.2,164.6" fill="#913f34"/>
+<polygon points="198.7,185 179,196.4 179,176 198.7,164.6" fill="#643030"/>
+<polygon points="179,153.2 198.7,164.6 179,176 159.2,164.6" fill="#f05d3e"/></g>
+<g style="animation:ld11d 8s ease-in-out 0s infinite">
+<polygon points="240.3,231.8 260,243.2 260,222.8 240.3,211.4" fill="#1e715c"/>
+<polygon points="279.8,231.8 260,243.2 260,222.8 279.8,211.4" fill="#18514a"/>
+<polygon points="260,200 279.8,211.4 260,222.8 240.3,211.4" fill="#29b382"/></g>
+<g style="animation:ld11e 8s ease-in-out 0s infinite">
+<polygon points="52.2,153.2 71.9,164.6 71.9,144.2 52.2,132.8" fill="#1e715c"/>
+<polygon points="91.7,153.2 71.9,164.6 71.9,144.2 91.7,132.8" fill="#18514a"/>
+<polygon points="71.9,121.4 91.7,132.8 71.9,144.2 52.2,132.8" fill="#29b382"/></g>
+<g style="animation:ld11f 8s ease-in-out 0s infinite">
+<polygon points="133.3,200 153,211.4 153,191 133.3,179.6" fill="#1e715c"/>
+<polygon points="172.7,200 153,211.4 153,191 172.7,179.6" fill="#18514a"/>
+<polygon points="153,168.2 172.7,179.6 153,191 133.3,179.6" fill="#29b382"/></g>
+<g style="animation:ld11g 8s ease-in-out 0s infinite">
+<polygon points="214.3,246.8 234.1,258.2 234.1,237.8 214.3,226.4" fill="#4f9482"/>
+<polygon points="253.8,246.8 234.1,258.2 234.1,237.8 253.8,226.4" fill="#396863"/>
+<polygon points="234.1,215 253.8,226.4 234.1,237.8 214.3,226.4" fill="#7ef0c4"/></g>
+<path d="M184,30h112v34h-112z" fill="#1a5c50"/>
+<text x="240" y="52" text-anchor="middle" font-size="15" fill="#e9eefb">Scheduler</text>
+<g style="animation:ld11h 8s linear 0s infinite">
+<text x="240" y="92" text-anchor="middle" font-size="14" fill="#ffba5c">1 pod lost, 1 rescheduled</text></g>
+</svg>

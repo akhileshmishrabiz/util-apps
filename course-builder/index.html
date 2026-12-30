@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Course Builder</title>
+<link rel="stylesheet" href="app.css">
+<style id="pagecss"></style>
+<style id="artcss"></style>
+<style id="gallerycss"></style>
+</head>
+<body>
+
+<!-- Your courses -->
+<main id="home" hidden>
+  <header class="top">
+    <h1>Course Builder</h1>
+    <div class="row">
+      <button class="btn go" id="newCourse" type="button">New course</button>
+      <button class="btn" id="openImport" type="button">Import</button>
+      <button class="btn" id="backupAll" type="button">Back up all</button>
+    </div>
+  </header>
+  <div id="courses"></div>
+  <p class="soft foot">Courses are saved in this browser, on this computer. Use “Back up all” to keep a copy or to move them to another computer.</p>
+</main>
+
+<!-- One course -->
+<div id="edit" hidden>
+  <aside class="side" aria-label="Course settings">
+    <button class="back" id="toHome" type="button">All courses</button>
+    <p class="soft">Click any text on the page to change it. In a list, press Enter for a new line. Clear a line to remove it.</p>
+    <div class="side-top">
+      <button class="btn go" id="copyHtml" type="button">Copy HTML for WordPress</button>
+      <div class="four">
+        <button class="btn" id="undo" type="button">Undo</button>
+        <button class="btn" id="redo" type="button">Redo</button>
+        <button class="btn" id="download" type="button">Download</button>
+        <button class="btn" id="preview" type="button">Preview</button>
+      </div>
+      <button class="btn" id="toPage" type="button">Go to the page</button>
+      <div class="two tight">
+        <button class="btn" id="wide" type="button" aria-pressed="true">Computer view</button>
+        <button class="btn" id="phone" type="button" aria-pressed="false">Phone view</button>
+      </div>
+    </div>
+    <div id="panel"></div>
+  </aside>
+  <div id="stage"></div>
+  <button class="btn go" id="endPreview" type="button">Back to editing</button>
+</div>
+
+<dialog id="dlgNew" aria-labelledby="newTitle">
+  <form id="newForm">
+    <h2 id="newTitle">New course</h2>
+    <label>Course name<input type="text" id="newName" maxlength="200" placeholder="9 Week Kubernetes on AWS Bootcamp"></label>
+    <fieldset>
+      <legend>Start with</legend>
+      <label class="chk"><input type="radio" name="from" value="outline" checked><span>An outline I have<small>Paste your syllabus. Weeks, topics and projects are filled in, and each week gets a matching animation.</small></span></label>
+      <label class="chk"><input type="radio" name="from" value="empty"><span>An empty course<small>You add the text yourself.</small></span></label>
+      <label class="chk"><input type="radio" name="from" value="copy"><span>A copy of another course</span></label>
+    </fieldset>
+    <label data-from="outline">Outline<textarea id="newOutline" spellcheck="false" placeholder="Module 1: AWS Foundations&#10;&#10;Week 1: AWS Networking&#10;VPC, subnets, route tables&#10;Security groups and NACLs&#10;Projects&#10;Build a production VPC from scratch"></textarea></label>
+    <label data-from="empty">Number of weeks<input type="number" id="newWeeks" min="1" max="60" value="8"></label>
+    <label data-from="copy">Course<select id="newCopy"></select></label>
+    <p class="warn" id="newError" role="alert"></p>
+    <div class="row end"><button class="btn" type="button" data-close>Cancel</button><button class="btn go" type="submit">Create course</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlgImport" aria-labelledby="importTitle">
+  <h2 id="importTitle">Import</h2>
+  <p>Paste the HTML box of a course page from WordPress, or open a backup file. Only text, prices, links, settings and your own animations are read.</p>
+  <label>Page HTML or backup<textarea id="importText" spellcheck="false"></textarea></label>
+  <label>Or open a file<input type="file" id="importFile" accept=".html,.json,.txt,.md"></label>
+  <p class="warn" id="importError" role="alert"></p>
+  <div class="row end"><button class="btn" type="button" data-close>Cancel</button><button class="btn go" type="button" id="importGo">Import</button></div>
+</dialog>
+
+<dialog id="dlgArt" class="big" aria-labelledby="artTitle">
+  <div class="row spread">
+    <h2 id="artTitle">Choose an animation</h2>
+    <div class="row"><button class="btn go" type="button" id="artNew">Make a new one</button><button class="btn" type="button" data-close>Close</button></div>
+  </div>
+  <label class="find">Search<input type="search" id="artFind" placeholder="vpc, kubernetes, terraform"></label>
+  <div id="artGrid"></div>
+</dialog>
+
+<dialog id="dlgMake" class="big" aria-labelledby="makeTitle">
+  <h2 id="makeTitle">Make a new animation</h2>
+  <div class="make">
+    <div>
+      <h3>1. Copy the prompt</h3>
+      <label>What should it show?<textarea id="makeStory" placeholder="An ALB sends traffic to servers in two zones. One zone fails, and all traffic moves to the other."></textarea></label>
+      <label>Or start from an idea<select id="makeIdea"></select></label>
+      <button class="btn" type="button" id="makeCopy">Copy the prompt</button>
+      <p class="soft">Paste it into Claude or another AI. It answers with SVG code.</p>
+      <h3>2. Paste the SVG code</h3>
+      <label>SVG code<textarea id="makeSvg" spellcheck="false" placeholder="&lt;svg …&gt; … &lt;/svg&gt;"></textarea></label>
+      <label>Or open an .svg file<input type="file" id="makeFile" accept=".svg,.txt,.html"></label>
+    </div>
+    <div>
+      <h3>3. Check it and save</h3>
+      <div id="makeView"><p class="soft">Your animation shows here.</p></div>
+      <p class="warn" id="makeNote" role="status"></p>
+      <label>Name<input type="text" id="makeName" maxlength="80"></label>
+    </div>
+  </div>
+  <div class="row end"><button class="btn" type="button" data-close>Cancel</button><button class="btn go" type="button" id="makeSave" disabled>Save and use it</button></div>
+</dialog>
+
+<dialog id="dlgCopy" aria-labelledby="copyTitle">
+  <h2 id="copyTitle">Copy this</h2>
+  <p>Your browser blocked automatic copying. The text is selected, so press Ctrl+C (or Cmd+C).</p>
+  <textarea id="copyText" readonly aria-label="Text to copy"></textarea>
+  <div class="row end"><button class="btn" type="button" data-close>Close</button></div>
+</dialog>
+
+<div id="toast" role="status"></div>
+
+<script src="js/model.js"></script>
+<script src="js/svg.js"></script>
+<script src="js/library.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/drawings.js"></script>
+<script src="js/fonts.js"></script>
+<script src="js/page-style.js"></script>
+<script src="js/page-script.js"></script>
+<script src="js/courses.js"></script>
+<script src="js/prompt.js"></script>
+<script src="js/render.js"></script>
+<script src="js/editor.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

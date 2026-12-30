@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="A PostgreSQL replica takes over when the primary fails" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>PostgreSQL failover</title>
+<desc>postgres postgresql failover replica statefulset cnpg database microservices</desc>
+<style>
+.flow{stroke-dasharray:8 8;animation:flow 1s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-16}}
+@keyframes ld14a{0%,24%{opacity:1;transform:none}30%,84%{opacity:0;transform:translate(0px,12px)}92%,100%{opacity:1;transform:none}}
+@keyframes ld14b{0%,22%{opacity:0;transform:none}25%,34%{opacity:1;transform:none}44%,100%{opacity:0;transform:translate(0px,12px)}}
+@keyframes ld14c{0%,46%{opacity:0}48%,90%{opacity:1}92%,100%{opacity:0}}
+@keyframes ld14d{0%,34%{transform:none}46%,90%{transform:translateX(144px)}98%,100%{transform:none}}
+</style>
+<ellipse cx="96" cy="176" rx="60" ry="26" fill="#14383b"/>
+<ellipse cx="240" cy="176" rx="60" ry="26" fill="#14383b"/>
+<ellipse cx="384" cy="176" rx="60" ry="26" fill="#14383b"/>
+<g style="animation:ld14a 7s ease-in-out 0s infinite">
+<path d="M57.6,108V171A38.4,22.2 0 0 0 134.4,171V108Z" fill="#1c6454"/>
+<path d="M57.6,129A38.4,22.2 0 0 0 134.4,129" fill="none" stroke="#259b74" stroke-width="2"/>
+<path d="M57.6,150A38.4,22.2 0 0 0 134.4,150" fill="none" stroke="#259b74" stroke-width="2"/>
+<ellipse cx="96" cy="108" rx="38.4" ry="22.2" fill="#29b382"/></g>
+<g style="animation:ld14b 7s ease-in-out 0s infinite" opacity="0">
+<path d="M57.6,108V171A38.4,22.2 0 0 0 134.4,171V108Z" fill="#7f3932"/>
+<path d="M57.6,129A38.4,22.2 0 0 0 134.4,129" fill="none" stroke="#ce523b" stroke-width="2"/>
+<path d="M57.6,150A38.4,22.2 0 0 0 134.4,150" fill="none" stroke="#ce523b" stroke-width="2"/>
+<ellipse cx="96" cy="108" rx="38.4" ry="22.2" fill="#f05d3e"/></g>
+<path d="M201.6,108V171A38.4,22.2 0 0 0 278.4,171V108Z" fill="#36628c"/>
+<path d="M201.6,129A38.4,22.2 0 0 0 278.4,129" fill="none" stroke="#5199d4" stroke-width="2"/>
+<path d="M201.6,150A38.4,22.2 0 0 0 278.4,150" fill="none" stroke="#5199d4" stroke-width="2"/>
+<ellipse cx="240" cy="108" rx="38.4" ry="22.2" fill="#5db0f2"/>
+<g style="animation:ld14c 7s linear 0s infinite" opacity="0">
+<path d="M201.6,108V171A38.4,22.2 0 0 0 278.4,171V108Z" fill="#1c6454"/>
+<path d="M201.6,129A38.4,22.2 0 0 0 278.4,129" fill="none" stroke="#259b74" stroke-width="2"/>
+<path d="M201.6,150A38.4,22.2 0 0 0 278.4,150" fill="none" stroke="#259b74" stroke-width="2"/>
+<ellipse cx="240" cy="108" rx="38.4" ry="22.2" fill="#29b382"/></g>
+<path d="M345.6,108V171A38.4,22.2 0 0 0 422.4,171V108Z" fill="#36628c"/>
+<path d="M345.6,129A38.4,22.2 0 0 0 422.4,129" fill="none" stroke="#5199d4" stroke-width="2"/>
+<path d="M345.6,150A38.4,22.2 0 0 0 422.4,150" fill="none" stroke="#5199d4" stroke-width="2"/>
+<ellipse cx="384" cy="108" rx="38.4" ry="22.2" fill="#5db0f2"/>
+<g style="animation:ld14d 7s ease-in-out 0s infinite">
+<path d="M50,50h92v30h-34l-12,12l-12,-12h-34z" fill="#ffba5c"/>
+<text x="96" y="71" text-anchor="middle" font-size="15" fill="#0e1527">primary</text></g>
+<path d="M156,166H196" class="flow" stroke="#5db0f2" stroke-width="2.5"/>
+<path d="M284,166H324" class="flow" stroke="#5db0f2" stroke-width="2.5"/>
+<text x="240" y="252" text-anchor="middle" font-size="15" fill="#e9eefb">PostgreSQL failover, no manual step</text>
+</svg>

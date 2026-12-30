@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="A question finds the three closest runbook chunks and gets an answer with its source" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>RAG finds the closest runbooks</title>
+<desc>rag embeddings vector search bedrock llm runbook retrieval</desc>
+<style>
+@keyframes ld26a{0%,22%{opacity:0}24%,94%{opacity:1}96%,100%{opacity:0}}
+@keyframes ld26b{0%,28%{opacity:0}30%,94%{opacity:1}96%,100%{opacity:0}}
+@keyframes ld26c{0%,34%{opacity:0}36%,94%{opacity:1}96%,100%{opacity:0}}
+@keyframes ld26d{0%,8%{opacity:0;transform:translate(0px,-78px)}15%,94%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld26e{0%,46%{transform:scaleX(0)}53%,94%{transform:scaleX(1);opacity:1}100%{opacity:0}}
+@keyframes ld26f{0%,53%{transform:scaleX(0)}60%,94%{transform:scaleX(1);opacity:1}100%{opacity:0}}
+@keyframes ld26g{0%,60%{transform:scaleX(0)}67%,94%{transform:scaleX(1);opacity:1}100%{opacity:0}}
+@keyframes ld26h{0%,67%{transform:scaleX(0)}74%,94%{transform:scaleX(1);opacity:1}100%{opacity:0}}
+@keyframes ld26i{0%,76%{opacity:0}78%,94%{opacity:1}96%,100%{opacity:0}}
+</style>
+<path d="M24,20h206v44h-176l-16,18v-18h-14z" fill="#e9eefb"/>
+<text x="127" y="47" text-anchor="middle" font-size="14.5" fill="#0e1527">Why is checkout slow?</text>
+<circle cx="38" cy="128" r="7" fill="#6a5f9e"/>
+<circle cx="70" cy="232" r="7" fill="#6a5f9e"/>
+<circle cx="58" cy="178" r="7" fill="#6a5f9e"/>
+<circle cx="96" cy="142" r="7" fill="#6a5f9e"/>
+<circle cx="104" cy="262" r="7" fill="#6a5f9e"/>
+<circle cx="128" cy="212" r="7" fill="#6a5f9e"/>
+<circle cx="142" cy="118" r="7" fill="#6a5f9e"/>
+<circle cx="176" cy="250" r="7" fill="#6a5f9e"/>
+<circle cx="188" cy="132" r="7" fill="#6a5f9e"/>
+<circle cx="214" cy="196" r="7" fill="#6a5f9e"/>
+<circle cx="222" cy="262" r="7" fill="#6a5f9e"/>
+<circle cx="246" cy="150" r="7" fill="#6a5f9e"/>
+<circle cx="250" cy="224" r="7" fill="#6a5f9e"/>
+<circle cx="86" cy="196" r="7" fill="#6a5f9e"/>
+<circle cx="164" cy="166" r="7" fill="#6a5f9e"/>
+<circle cx="196" cy="226" r="7" fill="#6a5f9e"/>
+<circle cx="120" cy="166" r="7" fill="#6a5f9e"/>
+<g style="animation:ld26a 8s linear 0s infinite">
+<path d="M150,196L128,212" stroke="#ffba5c" stroke-width="3"/>
+<circle cx="128" cy="212" r="10" fill="#ffba5c"/></g>
+<g style="animation:ld26b 8s linear 0s infinite">
+<path d="M150,196L164,166" stroke="#ffba5c" stroke-width="3"/>
+<circle cx="164" cy="166" r="10" fill="#ffba5c"/></g>
+<g style="animation:ld26c 8s linear 0s infinite">
+<path d="M150,196L214,196" stroke="#ffba5c" stroke-width="3"/>
+<circle cx="214" cy="196" r="10" fill="#ffba5c"/></g>
+<g style="animation:ld26d 8s ease-in-out 0s infinite">
+<circle cx="150" cy="196" r="9" fill="#e9eefb"/></g>
+<path d="M296,56h160v204h-160z" fill="#e9eefb"/>
+<text x="312" y="84" text-anchor="start" font-size="16" fill="#0e1527">Answer</text>
+<g style="animation:ld26e 8s linear 0s infinite;transform-origin:312px 0">
+<path d="M312,108h126" stroke="#7f8db0" stroke-width="8"/></g>
+<g style="animation:ld26f 8s linear 0s infinite;transform-origin:312px 0">
+<path d="M312,132h104" stroke="#7f8db0" stroke-width="8"/></g>
+<g style="animation:ld26g 8s linear 0s infinite;transform-origin:312px 0">
+<path d="M312,156h118" stroke="#7f8db0" stroke-width="8"/></g>
+<g style="animation:ld26h 8s linear 0s infinite;transform-origin:312px 0">
+<path d="M312,180h72" stroke="#7f8db0" stroke-width="8"/></g>
+<g style="animation:ld26i 8s linear 0s infinite">
+<path d="M312,212h128v30h-128z" fill="#ffba5c"/>
+<text x="376" y="232" text-anchor="middle" font-size="14" fill="#0e1527">From: RCA 18</text></g>
+</svg>

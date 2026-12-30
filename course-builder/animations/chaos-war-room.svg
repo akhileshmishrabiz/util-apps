@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="A chaos experiment breaks pods inside a limited blast radius, then they recover" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>Chaos test and recovery</title>
+<desc>chaos engineering incident response war room rca litmus outage</desc>
+<style>
+@keyframes ld18a{0%,18%{opacity:0;transform:scale(.1)}30%,62%{opacity:1;transform:scale(1)}74%,100%{opacity:0;transform:scale(1)}}
+@keyframes ld18b{0%,18%{opacity:0}20%,70%{opacity:1}72%,100%{opacity:0}}
+@keyframes ld18c{0%,26%{opacity:0}28%,64%{opacity:1}66%,100%{opacity:0}}
+@keyframes ld18d{0%,30%{opacity:0}32%,60%{opacity:1}62%,100%{opacity:0}}
+@keyframes ld18e{0%,12%{opacity:0;transform:translateY(-40px)}17%,22%{opacity:1;transform:none}27%,100%{opacity:0;transform:none}}
+@keyframes ld18f{0%,26%{opacity:0}28%,96%{opacity:1}98%,100%{opacity:0}}
+@keyframes ld18g{0%,46%{opacity:0}48%,96%{opacity:1}98%,100%{opacity:0}}
+@keyframes ld18h{0%,72%{opacity:0}74%,96%{opacity:1}98%,100%{opacity:0}}
+</style>
+<polygon points="99.7,155.1 277.4,257.7 277.4,249.6 99.7,147" fill="#604d39"/>
+<polygon points="417.7,176.7 277.4,257.7 277.4,249.6 417.7,168.6" fill="#352f2f"/>
+<polygon points="240,66 417.7,168.6 277.4,249.6 99.7,147" fill="#4d4035"/>
+<g style="animation:ld18a 7s ease-out 0s infinite;transform-origin:261px 159.2px">
+<ellipse cx="261" cy="159.2" rx="104" ry="60" fill="#743531" fill-opacity=".45" stroke="#f05d3e" stroke-width="2.5" stroke-dasharray="7 6"/></g>
+<polygon points="213.1,95 240,110.5 240,86.2 213.1,70.7" fill="#9a7546"/>
+<polygon points="266.9,95 240,110.5 240,86.2 266.9,70.7" fill="#6a543b"/>
+<polygon points="240,55.2 266.9,70.7 240,86.2 213.1,70.7" fill="#ffba5c"/>
+<polygon points="255.2,119.3 282.1,134.8 282.1,110.5 255.2,95" fill="#9a7546"/>
+<polygon points="309,119.3 282.1,134.8 282.1,110.5 309,95" fill="#6a543b"/>
+<polygon points="282.1,79.5 309,95 282.1,110.5 255.2,95" fill="#ffba5c"/>
+<polygon points="297.3,143.6 324.2,159.2 324.2,134.8 297.3,119.3" fill="#9a7546"/>
+<polygon points="351.1,143.6 324.2,159.2 324.2,134.8 351.1,119.3" fill="#6a543b"/>
+<polygon points="324.2,103.8 351.1,119.3 324.2,134.8 297.3,119.3" fill="#ffba5c"/>
+<polygon points="339.4,167.9 366.3,183.5 366.3,159.2 339.4,143.6" fill="#9a7546"/>
+<polygon points="393.2,167.9 366.3,183.5 366.3,159.2 393.2,143.6" fill="#6a543b"/>
+<polygon points="366.3,128.1 393.2,143.6 366.3,159.2 339.4,143.6" fill="#ffba5c"/>
+<polygon points="168.7,120.7 195.6,136.2 195.6,111.9 168.7,96.4" fill="#9a7546"/>
+<polygon points="222.5,120.7 195.6,136.2 195.6,111.9 222.5,96.4" fill="#6a543b"/>
+<polygon points="195.6,80.9 222.5,96.4 195.6,111.9 168.7,96.4" fill="#ffba5c"/>
+<polygon points="210.8,145 237.7,160.5 237.7,136.2 210.8,120.7" fill="#9a7546"/>
+<polygon points="264.6,145 237.7,160.5 237.7,136.2 264.6,120.7" fill="#6a543b"/>
+<polygon points="237.7,105.1 264.6,120.7 237.7,136.2 210.8,120.7" fill="#ffba5c"/>
+<g style="animation:ld18b 7s linear 0s infinite" opacity="0">
+<polygon points="210.8,145 237.7,160.5 237.7,136.2 210.8,120.7" fill="#913f34"/>
+<polygon points="264.6,145 237.7,160.5 237.7,136.2 264.6,120.7" fill="#643030"/>
+<polygon points="237.7,105.1 264.6,120.7 237.7,136.2 210.8,120.7" fill="#f05d3e"/></g>
+<polygon points="252.9,169.3 279.7,184.8 279.7,160.5 252.9,145" fill="#9a7546"/>
+<polygon points="306.6,169.3 279.7,184.8 279.7,160.5 306.6,145" fill="#6a543b"/>
+<polygon points="279.7,129.4 306.6,145 279.7,160.5 252.9,145" fill="#ffba5c"/>
+<g style="animation:ld18c 7s linear 0s infinite" opacity="0">
+<polygon points="252.9,169.3 279.7,184.8 279.7,160.5 252.9,145" fill="#913f34"/>
+<polygon points="306.6,169.3 279.7,184.8 279.7,160.5 306.6,145" fill="#643030"/>
+<polygon points="279.7,129.4 306.6,145 279.7,160.5 252.9,145" fill="#f05d3e"/></g>
+<polygon points="294.9,193.6 321.8,209.1 321.8,184.8 294.9,169.3" fill="#9a7546"/>
+<polygon points="348.7,193.6 321.8,209.1 321.8,184.8 348.7,169.3" fill="#6a543b"/>
+<polygon points="321.8,153.8 348.7,169.3 321.8,184.8 294.9,169.3" fill="#ffba5c"/>
+<polygon points="124.3,146.3 151.1,161.8 151.1,137.5 124.3,122" fill="#9a7546"/>
+<polygon points="178,146.3 151.1,161.8 151.1,137.5 178,122" fill="#6a543b"/>
+<polygon points="151.1,106.5 178,122 151.1,137.5 124.3,122" fill="#ffba5c"/>
+<polygon points="166.3,170.6 193.2,186.1 193.2,161.8 166.3,146.3" fill="#9a7546"/>
+<polygon points="220.1,170.6 193.2,186.1 193.2,161.8 220.1,146.3" fill="#6a543b"/>
+<polygon points="193.2,130.8 220.1,146.3 193.2,161.8 166.3,146.3" fill="#ffba5c"/>
+<g style="animation:ld18d 7s linear 0s infinite" opacity="0">
+<polygon points="166.3,170.6 193.2,186.1 193.2,161.8 166.3,146.3" fill="#913f34"/>
+<polygon points="220.1,170.6 193.2,186.1 193.2,161.8 220.1,146.3" fill="#643030"/>
+<polygon points="193.2,130.8 220.1,146.3 193.2,161.8 166.3,146.3" fill="#f05d3e"/></g>
+<polygon points="208.4,194.9 235.3,210.4 235.3,186.1 208.4,170.6" fill="#9a7546"/>
+<polygon points="262.2,194.9 235.3,210.4 235.3,186.1 262.2,170.6" fill="#6a543b"/>
+<polygon points="235.3,155.1 262.2,170.6 235.3,186.1 208.4,170.6" fill="#ffba5c"/>
+<polygon points="250.5,219.2 277.4,234.8 277.4,210.4 250.5,194.9" fill="#9a7546"/>
+<polygon points="304.3,219.2 277.4,234.8 277.4,210.4 304.3,194.9" fill="#6a543b"/>
+<polygon points="277.4,179.4 304.3,194.9 277.4,210.4 250.5,194.9" fill="#ffba5c"/>
+<g style="animation:ld18e 7s ease-in 0s infinite" opacity="0">
+<path d="M251.7,35.4l-26,48h18l-10,38l34,-54h-20l14,-32z" fill="#e9eefb"/></g>
+<text x="92" y="288" text-anchor="middle" font-size="15" fill="#866842">Detect</text>
+<g style="animation:ld18f 7s linear 0s infinite">
+<text x="92" y="288" text-anchor="middle" font-size="15" fill="#f05d3e">Detect</text></g>
+<text x="240" y="288" text-anchor="middle" font-size="15" fill="#866842">Mitigate</text>
+<g style="animation:ld18g 7s linear 0s infinite">
+<text x="240" y="288" text-anchor="middle" font-size="15" fill="#ffba5c">Mitigate</text></g>
+<text x="388" y="288" text-anchor="middle" font-size="15" fill="#866842">Resolve</text>
+<g style="animation:ld18h 7s linear 0s infinite">
+<text x="388" y="288" text-anchor="middle" font-size="15" fill="#29b382">Resolve</text></g>
+</svg>

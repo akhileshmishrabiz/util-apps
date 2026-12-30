@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Rows move from an old PostgreSQL database to a new one and the counts match" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>Database migration</title>
+<desc>database migration postgres python data rows</desc>
+<style>
+@keyframes ld10a{0%,60%{transform:none;opacity:1}65%{transform:translate(70px,-166px)}69%{transform:translate(174px,-166px)}74%,94%{transform:translate(244px,-88px);opacity:1}97%{transform:translate(244px,-88px);opacity:0}98%{transform:none;opacity:0}100%{transform:none;opacity:1}}
+@keyframes ld10b{0%,47%{transform:none;opacity:1}52%{transform:translate(70px,-144px)}56%{transform:translate(174px,-144px)}61%,94%{transform:translate(244px,-44px);opacity:1}97%{transform:translate(244px,-44px);opacity:0}98%{transform:none;opacity:0}100%{transform:none;opacity:1}}
+@keyframes ld10c{0%,34%{transform:none;opacity:1}39%{transform:translate(70px,-122px)}43%{transform:translate(174px,-122px)}48%,94%{transform:translate(244px,0px);opacity:1}97%{transform:translate(244px,0px);opacity:0}98%{transform:none;opacity:0}100%{transform:none;opacity:1}}
+@keyframes ld10d{0%,21%{transform:none;opacity:1}26%{transform:translate(70px,-100px)}30%{transform:translate(174px,-100px)}35%,94%{transform:translate(244px,44px);opacity:1}97%{transform:translate(244px,44px);opacity:0}98%{transform:none;opacity:0}100%{transform:none;opacity:1}}
+@keyframes ld10e{0%,8%{transform:none;opacity:1}13%{transform:translate(70px,-78px)}17%{transform:translate(174px,-78px)}22%,94%{transform:translate(244px,88px);opacity:1}97%{transform:translate(244px,88px);opacity:0}98%{transform:none;opacity:0}100%{transform:none;opacity:1}}
+@keyframes ld10f{0%,76%{opacity:0}78%,94%{opacity:1}96%,100%{opacity:0}}
+</style>
+<path d="M52,92V214A66,24 0 0 0 184,214V92" fill="#37222b" stroke="#ac4737" stroke-width="2"/>
+<path d="M296,92V214A66,24 0 0 0 428,214V92" fill="#223c43" stroke="#5cae95" stroke-width="2"/>
+<g style="animation:ld10a 8s linear 0s infinite">
+<path d="M58,196v14A60,20 0 0 0 178,210v-14z" fill="#4c8d7d"/>
+<ellipse cx="118" cy="196" rx="60" ry="20" fill="#78e5bc"/></g>
+<g style="animation:ld10b 8s linear 0s infinite">
+<path d="M58,174v14A60,20 0 0 0 178,188v-14z" fill="#4c8d7d"/>
+<ellipse cx="118" cy="174" rx="60" ry="20" fill="#78e5bc"/></g>
+<g style="animation:ld10c 8s linear 0s infinite">
+<path d="M58,152v14A60,20 0 0 0 178,166v-14z" fill="#4c8d7d"/>
+<ellipse cx="118" cy="152" rx="60" ry="20" fill="#78e5bc"/></g>
+<g style="animation:ld10d 8s linear 0s infinite">
+<path d="M58,130v14A60,20 0 0 0 178,144v-14z" fill="#4c8d7d"/>
+<ellipse cx="118" cy="130" rx="60" ry="20" fill="#78e5bc"/></g>
+<g style="animation:ld10e 8s linear 0s infinite">
+<path d="M58,108v14A60,20 0 0 0 178,122v-14z" fill="#4c8d7d"/>
+<ellipse cx="118" cy="108" rx="60" ry="20" fill="#78e5bc"/></g>
+<ellipse cx="118" cy="92" rx="66" ry="24" fill="none" stroke="#ac4737" stroke-width="2"/>
+<ellipse cx="362" cy="92" rx="66" ry="24" fill="none" stroke="#5cae95" stroke-width="2"/>
+<text x="118" y="270" text-anchor="middle" font-size="15" fill="#e9eefb">Old database</text>
+<text x="362" y="270" text-anchor="middle" font-size="15" fill="#e9eefb">New database</text>
+<g style="animation:ld10f 8s linear 0s infinite">
+<path d="M222,150l14,15l26,-32" fill="none" stroke="#29b382" stroke-width="7"/>
+<text x="240" y="196" text-anchor="middle" font-size="14" fill="#29b382">Rows match</text></g>
+</svg>

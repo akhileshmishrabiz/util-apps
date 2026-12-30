@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="A training pipeline registers a good model and stops a weak one at the quality gate" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>Training pipeline with a quality gate</title>
+<desc>mlops ml training pipeline mlflow registry argo workflows model</desc>
+<style>
+@keyframes ld23a{0%{opacity:0;transform:none}4%{opacity:1;transform:none}30%,33%{opacity:1;transform:translate(168.4px,97.2px)}40%{opacity:1;transform:translate(220.3px,127.2px)}45%,100%{opacity:0;transform:translate(249.4px,110.4px)}}
+@keyframes ld23b{0%,48%{opacity:0;transform:none}52%{opacity:1;transform:none}78%,81%{opacity:1;transform:translate(168.4px,97.2px)}90%{opacity:1;transform:translate(114.3px,142.8px)}95%,100%{opacity:0;transform:translate(101.8px,169.2px)}}
+@keyframes ld23c{0%,31%{opacity:0}33%,47%{opacity:1}49%,100%{opacity:0}}
+@keyframes ld23d{0%,79%{opacity:0}81%,96%{opacity:1}98%,100%{opacity:0}}
+</style>
+<polygon points="35.4,97.6 297.3,248.8 297.3,241.6 35.4,90.4" fill="#603e58"/>
+<polygon points="365.9,209.2 297.3,248.8 297.3,241.6 365.9,202" fill="#35293e"/>
+<polygon points="104,50.8 365.9,202 297.3,241.6 35.4,90.4" fill="#4d354d"/>
+<polygon points="89.5,76 116.5,91.6 116.5,61.6 89.5,46" fill="#3c6f9d"/>
+<polygon points="137.3,79.6 116.5,91.6 116.5,61.6 137.3,49.6" fill="#2c5074"/>
+<polygon points="110.2,34 137.3,49.6 116.5,61.6 89.5,46" fill="#5db0f2"/>
+<text x="129.8" y="33" text-anchor="start" font-size="14.5" fill="#5db0f2">Data</text>
+<polygon points="153.9,113.2 180.9,128.8 180.9,98.8 153.9,83.2" fill="#9a5c7b"/>
+<polygon points="201.7,116.8 180.9,128.8 180.9,98.8 201.7,86.8" fill="#6a435e"/>
+<polygon points="174.7,71.2 201.7,86.8 180.9,98.8 153.9,83.2" fill="#ff8fb8"/>
+<text x="194.3" y="70.2" text-anchor="start" font-size="14.5" fill="#ff8fb8">Train</text>
+<polygon points="218.3,150.4 245.3,166 245.3,136 218.3,120.4" fill="#9a7546"/>
+<polygon points="266.1,154 245.3,166 245.3,136 266.1,124" fill="#6a543b"/>
+<polygon points="239.1,108.4 266.1,124 245.3,136 218.3,120.4" fill="#ffba5c"/>
+<text x="258.7" y="107.4" text-anchor="start" font-size="14.5" fill="#ffba5c">Evaluate</text>
+<polygon points="70.7,74.8 324.3,221.2 299.4,235.6 45.8,89.2" fill="#3e2d44" stroke="#ab6485" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polygon points="260.9,183.4 266.1,186.4 266.1,145.6 260.9,142.6" fill="#8d93a2"/>
+<polygon points="270.3,184 266.1,186.4 266.1,145.6 270.3,143.2" fill="#616778"/>
+<polygon points="265.1,140.2 270.3,143.2 266.1,145.6 260.9,142.6" fill="#e9eefb"/>
+<path d="M300.8,168.4V199.6A19.3,11.2 0 0 0 339.5,199.6V168.4Z" fill="#1c6454"/>
+<path d="M300.8,178.8A19.3,11.2 0 0 0 339.5,178.8" fill="none" stroke="#259b74" stroke-width="2"/>
+<path d="M300.8,189.2A19.3,11.2 0 0 0 339.5,189.2" fill="none" stroke="#259b74" stroke-width="2"/>
+<ellipse cx="320.2" cy="168.4" rx="19.3" ry="11.2" fill="#29b382"/>
+<text x="322.2" y="143.6" text-anchor="middle" font-size="14.5" fill="#29b382">Registry</text>
+<g style="animation:ld23a 8s ease-in-out 0s infinite">
+<polygon points="55.2,87.4 69.7,95.8 69.7,79 55.2,70.6" fill="#1e715c"/>
+<polygon points="84.3,87.4 69.7,95.8 69.7,79 84.3,70.6" fill="#18514a"/>
+<polygon points="69.7,62.2 84.3,70.6 69.7,79 55.2,70.6" fill="#29b382"/></g>
+<g style="animation:ld23b 8s ease-in-out 0s infinite" opacity="0">
+<polygon points="55.2,87.4 69.7,95.8 69.7,79 55.2,70.6" fill="#913f34"/>
+<polygon points="84.3,87.4 69.7,95.8 69.7,79 84.3,70.6" fill="#643030"/>
+<polygon points="69.7,62.2 84.3,70.6 69.7,79 55.2,70.6" fill="#f05d3e"/></g>
+<polygon points="229.7,201.4 234.9,204.4 234.9,163.6 229.7,160.6" fill="#8d93a2"/>
+<polygon points="239.1,202 234.9,204.4 234.9,163.6 239.1,161.2" fill="#616778"/>
+<polygon points="233.9,158.2 239.1,161.2 234.9,163.6 229.7,160.6" fill="#e9eefb"/>
+<polygon points="265.1,140.2 270.3,143.2 234.9,163.6 229.7,160.6" fill="#e9eefb"/>
+<g style="animation:ld23c 8s linear 0s infinite">
+<text x="24" y="262" text-anchor="start" font-size="16" fill="#e9eefb">Accuracy 0.93</text>
+<text x="24" y="284" text-anchor="start" font-size="16" fill="#29b382">Registered</text></g>
+<g style="animation:ld23d 8s linear 0s infinite" opacity="0">
+<text x="24" y="262" text-anchor="start" font-size="16" fill="#e9eefb">Accuracy 0.71</text>
+<text x="24" y="284" text-anchor="start" font-size="16" fill="#f05d3e">Stopped at the gate</text></g>
+</svg>

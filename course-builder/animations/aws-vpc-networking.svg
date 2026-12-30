@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="A request reaches a private EC2 server and RDS through the load balancer, an update goes out through the NAT gateway, and direct access from the internet is blocked" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>AWS VPC networking</title>
+<desc>aws vpc networking subnet public private internet gateway nat alb rds route</desc>
+<style>
+.line{stroke-dasharray:6 6;animation:line 1s linear infinite}
+@keyframes line{to{stroke-dashoffset:-12}}
+@keyframes request{0%,3%{opacity:0;transform:none}4%{opacity:1;transform:none}10%{opacity:1;transform:translate(65.3px,-37.7px)}16%{opacity:1;transform:translate(107px,-61.7px)}25%{opacity:1;transform:translate(177.9px,-102.7px)}33%{opacity:1;transform:translate(262.3px,-61.7px)}35%,100%{opacity:0;transform:translate(262.3px,-61.7px)}}
+.request{animation:request 9s linear infinite}
+@keyframes update{0%,40%{opacity:0;transform:none}41%{opacity:1;transform:none}49%{opacity:1;transform:translate(6.8px,85.8px)}57%{opacity:1;transform:translate(-112.6px,65px)}64%{opacity:1;transform:translate(-177.9px,102.7px)}66%,100%{opacity:0;transform:translate(-177.9px,102.7px)}}
+.update{animation:update 9s linear infinite}
+@keyframes blocked{0%,71%{opacity:0;transform:none}72%{opacity:1;transform:none}79%{opacity:1;transform:translate(65.3px,-37.7px)}82%{opacity:1;transform:translate(47.3px,-27.3px)}88%{opacity:1;transform:translate(56.3px,-32.5px)}90%,100%{opacity:0;transform:translate(56.3px,-32.5px)}}
+.blocked{animation:blocked 9s linear infinite}
+@keyframes stop{0%,79%{opacity:0}81%,93%{opacity:1}95%,100%{opacity:0}}
+.stop{animation:stop 9s linear infinite}
+@keyframes note0{0%,36%{opacity:1}38%,100%{opacity:0}}
+.note0{animation:note0 9s linear infinite}
+@keyframes note1{0%,39%{opacity:0}41%,68%{opacity:1}70%,100%{opacity:0}}
+.note1{animation:note1 9s linear infinite}
+@keyframes note2{0%,71%{opacity:0}73%,95%{opacity:1}97%,100%{opacity:0}}
+.note2{animation:note2 9s linear infinite}
+</style>
+<polygon points="87.9,151.4 268,255.4 268,247.6 87.9,143.6" fill="#294a6c"/>
+<polygon points="430.1,161.8 268,255.4 268,247.6 430.1,154" fill="#1b2e47"/>
+<polygon points="250,50 430.1,154 268,247.6 87.9,143.6" fill="#233d5c"/>
+<polygon points="250,57.8 416.6,154 342.3,196.9 175.7,100.7" fill="#1e3450" stroke="#417aab" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polygon points="168.9,104.6 335.6,200.8 274.8,235.9 108.1,139.7" fill="#113f4d" stroke="#189fa3" stroke-width="1.5" stroke-dasharray="5 5"/>
+<polyline points="84.5,216.3 149.8,178.6" fill="none" stroke="#417aab" stroke-width="2" class="line"/>
+<polyline points="149.8,178.6 191.5,154.5" fill="none" stroke="#417aab" stroke-width="2" class="line"/>
+<polyline points="191.5,154.5 262.4,113.6" fill="none" stroke="#417aab" stroke-width="2" class="line"/>
+<polyline points="262.4,113.6 346.8,154.5" fill="none" stroke="#417aab" stroke-width="2" class="line"/>
+<polyline points="262.4,113.6 269.1,199.4" fill="none" stroke="#ab8049" stroke-width="2" class="line"/>
+<polyline points="269.1,199.4 149.8,178.6" fill="none" stroke="#ab8049" stroke-width="2" class="line"/>
+<polygon points="237.6,114.4 262.4,128.7 262.4,102.7 237.6,88.4" fill="#3c6f9d"/>
+<polygon points="287.2,114.4 262.4,128.7 262.4,102.7 287.2,88.4" fill="#2c5074"/>
+<polygon points="262.4,74.1 287.2,88.4 262.4,102.7 237.6,88.4" fill="#5db0f2"/>
+<path d="M327.2,128V155.3A19.7,11.3 0 0 0 366.5,155.3V128Z" fill="#36628c"/>
+<path d="M327.2,137.1A19.7,11.3 0 0 0 366.5,137.1" fill="none" stroke="#5199d4" stroke-width="2"/>
+<path d="M327.2,146.2A19.7,11.3 0 0 0 366.5,146.2" fill="none" stroke="#5199d4" stroke-width="2"/>
+<ellipse cx="346.8" cy="128" rx="19.7" ry="11.3" fill="#5db0f2"/>
+<polygon points="166.7,155.3 191.5,169.6 191.5,143.6 166.7,129.3" fill="#179096"/>
+<polygon points="216.2,155.3 191.5,169.6 191.5,143.6 216.2,129.3" fill="#146670"/>
+<polygon points="191.5,115 216.2,129.3 191.5,143.6 166.7,129.3" fill="#1de9e6"/>
+<polygon points="244.4,200.2 269.1,214.5 269.1,188.5 244.4,174.2" fill="#9a7546"/>
+<polygon points="293.9,200.2 269.1,214.5 269.1,188.5 293.9,174.2" fill="#6a543b"/>
+<polygon points="269.1,159.8 293.9,174.2 269.1,188.5 244.4,174.2" fill="#ffba5c"/>
+<polygon points="129.5,179.3 149.8,191 149.8,167.6 129.5,155.9" fill="#179096"/>
+<polygon points="170.1,179.3 149.8,191 149.8,167.6 170.1,155.9" fill="#146670"/>
+<polygon points="149.8,144.2 170.1,155.9 149.8,167.6 129.5,155.9" fill="#1de9e6"/>
+<polygon points="57.5,217 84.5,232.6 84.5,209.2 57.5,193.6" fill="#8d93a2"/>
+<polygon points="111.5,217 84.5,232.6 84.5,209.2 111.5,193.6" fill="#616778"/>
+<polygon points="84.5,178.1 111.5,193.6 84.5,209.2 57.5,193.6" fill="#e9eefb"/>
+<g class="request" opacity="0">
+<circle cx="84.5" cy="201.9" r="8" fill="#e9eefb" stroke="#0e1527" stroke-width="2.5"/></g>
+<g class="update" opacity="0">
+<circle cx="262.4" cy="99.3" r="8" fill="#ffba5c" stroke="#0e1527" stroke-width="2.5"/></g>
+<g class="blocked" opacity="0">
+<circle cx="84.5" cy="201.9" r="8" fill="#f05d3e" stroke="#0e1527" stroke-width="2.5"/></g>
+<g class="stop" opacity="0">
+<path d="M140.8,136.2l18,18m0,-18l-18,18" stroke="#f05d3e" stroke-width="5" fill="none"/></g>
+<text x="84.5" y="260" text-anchor="middle" font-size="15" fill="#e9eefb">Internet</text>
+<text x="104" y="126" text-anchor="end" font-size="15" fill="#1de9e6">IGW</text>
+<text x="140" y="103" text-anchor="end" font-size="15" fill="#1de9e6">ALB</text>
+<text x="276.4" y="43" text-anchor="middle" font-size="15" fill="#5db0f2">EC2</text>
+<text x="380.8" y="112" text-anchor="start" font-size="15" fill="#5db0f2">RDS</text>
+<text x="296" y="206" text-anchor="start" font-size="14" fill="#ffba5c">NAT</text>
+<text x="464" y="66" text-anchor="end" font-size="14" fill="#5199d4">Private subnet</text>
+<text x="464" y="236" text-anchor="end" font-size="14" fill="#1bc9c9">Public subnet</text>
+<g class="note0">
+<text x="464" y="284" text-anchor="end" font-size="16" fill="#e9eefb">In: through the ALB</text></g>
+<g class="note1" opacity="0">
+<text x="464" y="284" text-anchor="end" font-size="16" fill="#ffba5c">Out: through NAT</text></g>
+<g class="note2" opacity="0">
+<text x="464" y="284" text-anchor="end" font-size="16" fill="#f05d3e">Direct access: blocked</text></g>
+</svg>

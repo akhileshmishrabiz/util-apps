@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Canary traffic shifts from version 1 to version 2" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>Canary release</title>
+<desc>canary traffic istio service mesh linkerd autoscaling release</desc>
+<style>
+@keyframes ld15a{0%{opacity:1;transform:none}9%{opacity:1;transform:translate(166px,0)}17%{opacity:1;transform:translate(298px,-74px)}18%,100%{opacity:0;transform:translate(298px,-74px)}}
+@keyframes ld15b{0%{opacity:1;transform:none}9%{opacity:1;transform:translate(166px,0)}17%{opacity:1;transform:translate(298px,64px)}18%,100%{opacity:0;transform:translate(298px,64px)}}
+@keyframes ld15c{0%,32%{opacity:1}33%,100%{opacity:0}}
+@keyframes ld15d{0%,34%{opacity:0}35%,65%{opacity:1}66%,100%{opacity:0}}
+@keyframes ld15e{0%,67%{opacity:0}68%,100%{opacity:1}}
+</style>
+<polygon points="316.1,81.9 372,114.2 372,104 316.1,71.7" fill="#174b46"/>
+<polygon points="427.9,81.9 372,114.2 372,104 427.9,71.7" fill="#122e36"/>
+<polygon points="372,39.4 427.9,71.7 372,104 316.1,71.7" fill="#153e3f"/>
+<polygon points="336.7,70 372,90.4 372,49.6 336.7,29.2" fill="#1e715c"/>
+<polygon points="407.3,70 372,90.4 372,49.6 407.3,29.2" fill="#18514a"/>
+<polygon points="372,8.8 407.3,29.2 372,49.6 336.7,29.2" fill="#29b382"/>
+<text x="434" y="72" text-anchor="start" font-size="17" fill="#e9eefb">v1</text>
+<polygon points="316.1,219.9 372,252.2 372,242 316.1,209.7" fill="#174b46"/>
+<polygon points="427.9,219.9 372,252.2 372,242 427.9,209.7" fill="#122e36"/>
+<polygon points="372,177.4 427.9,209.7 372,242 316.1,209.7" fill="#153e3f"/>
+<polygon points="336.7,208 372,228.4 372,187.6 336.7,167.2" fill="#4f9482"/>
+<polygon points="407.3,208 372,228.4 372,187.6 407.3,167.2" fill="#396863"/>
+<polygon points="372,146.8 407.3,167.2 372,187.6 336.7,167.2" fill="#7ef0c4"/>
+<text x="434" y="210" text-anchor="start" font-size="17" fill="#e9eefb">v2</text>
+<path d="M24,140H190M190,140L322,66M190,140L322,204" fill="none" stroke="#19544b" stroke-width="2.5"/>
+<path d="M190,112l28,28l-28,28l-28,-28z" fill="#18a9ad"/>
+<g style="animation:ld15a 9s linear 0s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#29b382"/></g>
+<g style="animation:ld15a 9s linear 0.5s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#29b382"/></g>
+<g style="animation:ld15a 9s linear 1s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#29b382"/></g>
+<g style="animation:ld15b 9s linear 1.5s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#7ef0c4"/></g>
+<g style="animation:ld15a 9s linear 2s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#29b382"/></g>
+<g style="animation:ld15a 9s linear 2.5s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#29b382"/></g>
+<g style="animation:ld15a 9s linear 3s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#29b382"/></g>
+<g style="animation:ld15b 9s linear 3.5s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#7ef0c4"/></g>
+<g style="animation:ld15a 9s linear 4s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#29b382"/></g>
+<g style="animation:ld15b 9s linear 4.5s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#7ef0c4"/></g>
+<g style="animation:ld15a 9s linear 5s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#29b382"/></g>
+<g style="animation:ld15b 9s linear 5.5s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#7ef0c4"/></g>
+<g style="animation:ld15b 9s linear 6s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#7ef0c4"/></g>
+<g style="animation:ld15b 9s linear 6.5s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#7ef0c4"/></g>
+<g style="animation:ld15b 9s linear 7s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#7ef0c4"/></g>
+<g style="animation:ld15b 9s linear 7.5s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#7ef0c4"/></g>
+<g style="animation:ld15b 9s linear 8s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#7ef0c4"/></g>
+<g style="animation:ld15b 9s linear 8.5s infinite" opacity="0">
+<circle cx="24" cy="140" r="6.5" fill="#7ef0c4"/></g>
+<g style="animation:ld15c 9s linear 0s infinite">
+<text x="236" y="82" text-anchor="middle" font-size="18" fill="#29b382">90%</text>
+<text x="236" y="214" text-anchor="middle" font-size="18" fill="#7ef0c4">10%</text></g>
+<g style="animation:ld15d 9s linear 0s infinite" opacity="0">
+<text x="236" y="82" text-anchor="middle" font-size="18" fill="#29b382">50%</text>
+<text x="236" y="214" text-anchor="middle" font-size="18" fill="#7ef0c4">50%</text></g>
+<g style="animation:ld15e 9s linear 0s infinite" opacity="0">
+<text x="236" y="82" text-anchor="middle" font-size="18" fill="#29b382">0%</text>
+<text x="236" y="214" text-anchor="middle" font-size="18" fill="#7ef0c4">100%</text></g>
+<text x="24" y="122" text-anchor="start" font-size="15" fill="#e9eefb">Traffic</text>
+</svg>
