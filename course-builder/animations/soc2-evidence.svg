@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Evidence from pull requests, CloudTrail, AWS Config and access reviews fills a SOC 2 checklist" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>SOC 2 evidence</title>
+<desc>soc2 soc audit compliance evidence cloud devsecops</desc>
+<style>
+@keyframes ld21a{0%,6%{opacity:1;transform:none}15%{opacity:1;transform:translate(268px,42px) scale(.5)}17%,94%{opacity:0;transform:translate(268px,42px) scale(.5)}95%{opacity:0;transform:none}100%{opacity:1;transform:none}}
+@keyframes ld21b{0%,16%{opacity:0}18%,95%{opacity:1}97%,100%{opacity:0}}
+@keyframes ld21c{0%,25%{opacity:1;transform:none}34%{opacity:1;transform:translate(268px,28px) scale(.5)}36%,94%{opacity:0;transform:translate(268px,28px) scale(.5)}95%{opacity:0;transform:none}100%{opacity:1;transform:none}}
+@keyframes ld21d{0%,35%{opacity:0}37%,95%{opacity:1}97%,100%{opacity:0}}
+@keyframes ld21e{0%,44%{opacity:1;transform:none}53%{opacity:1;transform:translate(268px,14px) scale(.5)}55%,94%{opacity:0;transform:translate(268px,14px) scale(.5)}95%{opacity:0;transform:none}100%{opacity:1;transform:none}}
+@keyframes ld21f{0%,54%{opacity:0}56%,95%{opacity:1}97%,100%{opacity:0}}
+@keyframes ld21g{0%,63%{opacity:1;transform:none}72%{opacity:1;transform:translate(268px,0px) scale(.5)}74%,94%{opacity:0;transform:translate(268px,0px) scale(.5)}95%{opacity:0;transform:none}100%{opacity:1;transform:none}}
+@keyframes ld21h{0%,73%{opacity:0}75%,95%{opacity:1}97%,100%{opacity:0}}
+</style>
+<path d="M286,34h162v236h-162z" fill="#e9eefb"/>
+<path d="M334,22h66v24h-66z" fill="#f05d3e"/>
+<text x="367" y="74" text-anchor="middle" font-size="15" fill="#0e1527">SOC 2 evidence</text>
+<path d="M24,42h150v36h-150z" fill="none" stroke="#168a90" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M306,92h20v20h-20z" fill="none" stroke="#0e1527" stroke-width="2.5"/>
+<path d="M340,102h88" stroke="#aebbd9" stroke-width="6"/>
+<g style="animation:ld21a 8s ease-in-out 0s infinite;transform-origin:99px 62px">
+<path d="M24,42h150v36h-150z" fill="#19b4b6"/>
+<text x="99" y="66" text-anchor="middle" font-size="14.5" fill="#0e1527">Pull requests</text></g>
+<g style="animation:ld21b 8s linear 0s infinite">
+<path d="M309,101l6,7l12,-15" fill="none" stroke="#f05d3e" stroke-width="5"/></g>
+<path d="M24,98h150v36h-150z" fill="none" stroke="#396a97" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M306,134h20v20h-20z" fill="none" stroke="#0e1527" stroke-width="2.5"/>
+<path d="M340,144h79" stroke="#aebbd9" stroke-width="6"/>
+<g style="animation:ld21c 8s ease-in-out 0s infinite;transform-origin:99px 118px">
+<path d="M24,98h150v36h-150z" fill="#4989bf"/>
+<text x="99" y="122" text-anchor="middle" font-size="14.5" fill="#0e1527">CloudTrail</text></g>
+<g style="animation:ld21d 8s linear 0s infinite">
+<path d="M309,143l6,7l12,-15" fill="none" stroke="#f05d3e" stroke-width="5"/></g>
+<path d="M24,154h150v36h-150z" fill="none" stroke="#937044" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M306,176h20v20h-20z" fill="none" stroke="#0e1527" stroke-width="2.5"/>
+<path d="M340,186h70" stroke="#aebbd9" stroke-width="6"/>
+<g style="animation:ld21e 8s ease-in-out 0s infinite;transform-origin:99px 174px">
+<path d="M24,154h150v36h-150z" fill="#c3914f"/>
+<text x="99" y="178" text-anchor="middle" font-size="14.5" fill="#0e1527">AWS Config</text></g>
+<g style="animation:ld21f 8s linear 0s infinite">
+<path d="M309,185l6,7l12,-15" fill="none" stroke="#f05d3e" stroke-width="5"/></g>
+<path d="M24,210h150v36h-150z" fill="none" stroke="#4c8d7d" stroke-width="2" stroke-dasharray="5 5"/>
+<path d="M306,218h20v20h-20z" fill="none" stroke="#0e1527" stroke-width="2.5"/>
+<path d="M340,228h61" stroke="#aebbd9" stroke-width="6"/>
+<g style="animation:ld21g 8s ease-in-out 0s infinite;transform-origin:99px 230px">
+<path d="M24,210h150v36h-150z" fill="#62b99d"/>
+<text x="99" y="234" text-anchor="middle" font-size="14.5" fill="#0e1527">Access review</text></g>
+<g style="animation:ld21h 8s linear 0s infinite">
+<path d="M309,227l6,7l12,-15" fill="none" stroke="#f05d3e" stroke-width="5"/></g>
+</svg>

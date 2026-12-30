@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="vLLM fills free batch slots with new requests as soon as others finish" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>vLLM fills free slots</title>
+<desc>inference llm vllm batching tokens gpu throughput latency</desc>
+<style>
+@keyframes ld25a{0%,6%{opacity:0}7%,95%{opacity:1}96%,100%{opacity:0}}
+@keyframes ld25b{0%,12%{opacity:0}13%,95%{opacity:1}96%,100%{opacity:0}}
+@keyframes ld25c{0%,18%{opacity:0}19%,95%{opacity:1}96%,100%{opacity:0}}
+@keyframes ld25d{0%,24%{opacity:0}25%,95%{opacity:1}96%,100%{opacity:0}}
+@keyframes ld25e{0%,30%{opacity:0}31%,95%{opacity:1}96%,100%{opacity:0}}
+@keyframes ld25f{0%,36%{opacity:0}37%,95%{opacity:1}96%,100%{opacity:0}}
+@keyframes ld25g{0%,42%{opacity:0}43%,95%{opacity:1}96%,100%{opacity:0}}
+@keyframes ld25h{0%,48%{opacity:0}49%,95%{opacity:1}96%,100%{opacity:0}}
+@keyframes ld25i{0%,54%{opacity:0}55%,95%{opacity:1}96%,100%{opacity:0}}
+@keyframes ld25j{0%,60%{opacity:0}61%,95%{opacity:1}96%,100%{opacity:0}}
+@keyframes ld25k{0%,66%{opacity:0}67%,95%{opacity:1}96%,100%{opacity:0}}
+@keyframes ld25l{0%,72%{opacity:0}73%,95%{opacity:1}96%,100%{opacity:0}}
+</style>
+<path d="M82,50h380v188h-380z" fill="#32273d"/>
+<text x="24" y="84" text-anchor="start" font-size="14" fill="#b76a8c">Slot 1</text>
+<text x="24" y="128" text-anchor="start" font-size="14" fill="#b76a8c">Slot 2</text>
+<text x="24" y="172" text-anchor="start" font-size="14" fill="#b76a8c">Slot 3</text>
+<text x="24" y="216" text-anchor="start" font-size="14" fill="#b76a8c">Slot 4</text>
+<g style="animation:ld25a 8s linear 0s infinite">
+<path d="M92,62h26v32h-26z" fill="#1de9e6" stroke="#e9eefb" stroke-width="3"/>
+<path d="M92,106h26v32h-26z" fill="#ffba5c" stroke="#e9eefb" stroke-width="3"/>
+<path d="M92,150h26v32h-26z" fill="#29b382" stroke="#e9eefb" stroke-width="3"/>
+<path d="M92,194h26v32h-26z" fill="#ff8fb8" stroke="#e9eefb" stroke-width="3"/></g>
+<g style="animation:ld25b 8s linear 0s infinite">
+<path d="M122,62h26v32h-26z" fill="#1de9e6"/>
+<path d="M122,106h26v32h-26z" fill="#ffba5c"/>
+<path d="M122,150h26v32h-26z" fill="#29b382"/>
+<path d="M122,194h26v32h-26z" fill="#ff8fb8"/></g>
+<g style="animation:ld25c 8s linear 0s infinite">
+<path d="M152,62h26v32h-26z" fill="#1de9e6"/>
+<path d="M152,106h26v32h-26z" fill="#ffba5c"/>
+<path d="M152,150h26v32h-26z" fill="#29b382"/>
+<path d="M152,194h26v32h-26z" fill="#ff8fb8"/></g>
+<g style="animation:ld25d 8s linear 0s infinite">
+<path d="M182,62h26v32h-26z" fill="#1de9e6"/>
+<path d="M182,106h26v32h-26z" fill="#ffba5c"/>
+<path d="M182,150h26v32h-26z" fill="#29b382"/>
+<path d="M182,194h26v32h-26z" fill="#ff8fb8"/></g>
+<g style="animation:ld25e 8s linear 0s infinite">
+<path d="M212,62h26v32h-26z" fill="#1de9e6"/>
+<path d="M212,106h26v32h-26z" fill="#ffba5c"/>
+<path d="M212,150h26v32h-26z" fill="#5db0f2" stroke="#e9eefb" stroke-width="3"/>
+<path d="M212,194h26v32h-26z" fill="#ff8fb8"/></g>
+<g style="animation:ld25f 8s linear 0s infinite">
+<path d="M242,62h26v32h-26z" fill="#1de9e6"/>
+<path d="M242,106h26v32h-26z" fill="#ffba5c"/>
+<path d="M242,150h26v32h-26z" fill="#5db0f2"/>
+<path d="M242,194h26v32h-26z" fill="#ff8fb8"/></g>
+<g style="animation:ld25g 8s linear 0s infinite">
+<path d="M272,62h26v32h-26z" fill="#1de9e6"/>
+<path d="M272,106h26v32h-26z" fill="#ffba5c"/>
+<path d="M272,150h26v32h-26z" fill="#5db0f2"/>
+<path d="M272,194h26v32h-26z" fill="#ff8fb8"/></g>
+<g style="animation:ld25h 8s linear 0s infinite">
+<path d="M302,62h26v32h-26z" fill="#b69cff" stroke="#e9eefb" stroke-width="3"/>
+<path d="M302,106h26v32h-26z" fill="#ffba5c"/>
+<path d="M302,150h26v32h-26z" fill="#5db0f2"/>
+<path d="M302,194h26v32h-26z" fill="#ff8fb8"/></g>
+<g style="animation:ld25i 8s linear 0s infinite">
+<path d="M332,62h26v32h-26z" fill="#b69cff"/>
+<path d="M332,106h26v32h-26z" fill="#ffba5c"/>
+<path d="M332,150h26v32h-26z" fill="#5db0f2"/>
+<path d="M332,194h26v32h-26z" fill="#ff8fb8"/></g>
+<g style="animation:ld25j 8s linear 0s infinite">
+<path d="M362,62h26v32h-26z" fill="#b69cff"/>
+<path d="M362,106h26v32h-26z" fill="#ffba5c"/>
+<path d="M362,150h26v32h-26z" fill="#5db0f2"/>
+<path d="M362,194h26v32h-26z" fill="#7ef0c4" stroke="#e9eefb" stroke-width="3"/></g>
+<g style="animation:ld25k 8s linear 0s infinite">
+<path d="M392,62h26v32h-26z" fill="#b69cff"/>
+<path d="M392,106h26v32h-26z" fill="#ffba5c"/>
+<path d="M392,150h26v32h-26z" fill="#5db0f2"/>
+<path d="M392,194h26v32h-26z" fill="#7ef0c4"/></g>
+<g style="animation:ld25l 8s linear 0s infinite">
+<path d="M422,62h26v32h-26z" fill="#b69cff"/>
+<path d="M422,106h26v32h-26z" fill="#ffba5c"/>
+<path d="M422,150h26v32h-26z" fill="#5db0f2"/>
+<path d="M422,194h26v32h-26z" fill="#7ef0c4"/></g>
+<text x="82" y="36" text-anchor="start" font-size="16" fill="#e9eefb">vLLM on one GPU</text>
+<text x="24" y="284" text-anchor="start" font-size="15" fill="#ff8fb8">A finished request frees its slot at once</text>
+</svg>

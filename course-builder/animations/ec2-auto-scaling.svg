@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="An Auto Scaling group adds EC2 servers in two zones when CPU goes above target, then replaces a server that fails its health check" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>EC2 Auto Scaling architecture</title>
+<desc>aws ec2 auto scaling autoscaling asg architecture availability zones alb health check cpu target tracking</desc>
+<style>
+.line{stroke-dasharray:6 6;animation:line 1s linear infinite}
+@keyframes line{to{stroke-dashoffset:-12}}
+@keyframes old{0%,68%{opacity:1}72%,96%{opacity:0}99%,100%{opacity:1}}
+.old{animation:old 9s linear infinite}
+@keyframes sick{0%,58%{opacity:0}60%,68%{opacity:1}72%,100%{opacity:0}}
+.sick{animation:sick 9s linear infinite}
+@keyframes fresh{0%,74%{opacity:0;transform:translate(0px,-62.4px)}80%,95%{opacity:1;transform:none}99%,100%{opacity:0;transform:none}}
+.fresh{animation:fresh 9s ease-in-out infinite}
+@keyframes add2{0%,35%{opacity:0;transform:translate(0px,-62.4px)}41%,95%{opacity:1;transform:none}99%,100%{opacity:0;transform:none}}
+.add2{animation:add2 9s ease-in-out infinite}
+@keyframes add1{0%,27%{opacity:0;transform:translate(0px,-62.4px)}33%,95%{opacity:1;transform:none}99%,100%{opacity:0;transform:none}}
+.add1{animation:add1 9s ease-in-out infinite}
+.cpu{transform:scaleX(.5);transform-origin:300px 0;animation:cpu 9s ease-in-out infinite}
+@keyframes cpu{0%,12%{transform:scaleX(.35)}24%,36%{transform:scaleX(.82)}50%,96%{transform:scaleX(.5)}100%{transform:scaleX(.35)}}
+@keyframes hot{0%,18%{opacity:0}22%,40%{opacity:1}46%,100%{opacity:0}}
+.hot{animation:hot 9s linear infinite}
+@keyframes say0{0%,16%{opacity:1}18%,98%{opacity:0}100%{opacity:1}}
+.say0{animation:say0 9s linear infinite}
+@keyframes say1{0%,16%{opacity:0}18%,42%{opacity:1}44%,100%{opacity:0}}
+.say1{animation:say1 9s linear infinite}
+@keyframes say2{0%,42%{opacity:0}44%,57%{opacity:1}59%,100%{opacity:0}}
+.say2{animation:say2 9s linear infinite}
+@keyframes say3{0%,57%{opacity:0}59%,72%{opacity:1}74%,100%{opacity:0}}
+.say3{animation:say3 9s linear infinite}
+@keyframes say4{0%,72%{opacity:0}74%,96%{opacity:1}98%,100%{opacity:0}}
+.say4{animation:say4 9s linear infinite}
+</style>
+<polygon points="194.3,140.4 319,212.4 319,205.2 194.3,133.2" fill="#294a6c"/>
+<polygon points="373.1,181.2 319,212.4 319,205.2 373.1,174" fill="#1b2e47"/>
+<polygon points="248.4,102 373.1,174 319,205.2 194.3,133.2" fill="#233d5c"/>
+<polygon points="123.6,181.2 248.4,253.2 248.4,246 123.6,174" fill="#294a6c"/>
+<polygon points="302.4,222 248.4,253.2 248.4,246 302.4,214.8" fill="#1b2e47"/>
+<polygon points="177.7,142.8 302.4,214.8 248.4,246 123.6,174" fill="#233d5c"/>
+<polyline points="73.8,72.5 136.1,108.5" fill="none" stroke="#417aab" stroke-width="2" class="line"/>
+<polyline points="136.1,108.5 227.6,120.5" fill="none" stroke="#417aab" stroke-width="2" class="line"/>
+<polyline points="136.1,108.5 156.9,161.3" fill="none" stroke="#417aab" stroke-width="2" class="line"/>
+<polygon points="48.8,73.2 73.8,87.6 73.8,66 48.8,51.6" fill="#8d93a2"/>
+<polygon points="98.7,73.2 73.8,87.6 73.8,66 98.7,51.6" fill="#616778"/>
+<polygon points="73.8,37.2 98.7,51.6 73.8,66 48.8,51.6" fill="#e9eefb"/>
+<polygon points="111.2,109.2 136.1,123.6 136.1,92.4 111.2,78" fill="#179096"/>
+<polygon points="161.1,109.2 136.1,123.6 136.1,92.4 161.1,78" fill="#146670"/>
+<polygon points="136.1,63.6 161.1,78 136.1,92.4 111.2,78" fill="#1de9e6"/>
+<g class="old">
+<polygon points="219.3,130.8 244.2,145.2 244.2,117.6 219.3,103.2" fill="#3c6f9d"/>
+<polygon points="269.1,130.8 244.2,145.2 244.2,117.6 269.1,103.2" fill="#2c5074"/>
+<polygon points="244.2,88.8 269.1,103.2 244.2,117.6 219.3,103.2" fill="#5db0f2"/></g>
+<g class="sick" opacity="0">
+<polygon points="219.3,130.8 244.2,145.2 244.2,117.6 219.3,103.2" fill="#913f34"/>
+<polygon points="269.1,130.8 244.2,145.2 244.2,117.6 269.1,103.2" fill="#643030"/>
+<polygon points="244.2,88.8 269.1,103.2 244.2,117.6 219.3,103.2" fill="#f05d3e"/></g>
+<g class="fresh" opacity="0">
+<polygon points="219.3,130.8 244.2,145.2 244.2,117.6 219.3,103.2" fill="#1e715c"/>
+<polygon points="269.1,130.8 244.2,145.2 244.2,117.6 269.1,103.2" fill="#18514a"/>
+<polygon points="244.2,88.8 269.1,103.2 244.2,117.6 219.3,103.2" fill="#29b382"/></g>
+<g class="add2">
+<polygon points="258.7,153.6 283.7,168 283.7,140.4 258.7,126" fill="#3c6f9d"/>
+<polygon points="308.6,153.6 283.7,168 283.7,140.4 308.6,126" fill="#2c5074"/>
+<polygon points="283.7,111.6 308.6,126 283.7,140.4 258.7,126" fill="#5db0f2"/></g>
+<polygon points="148.6,171.6 173.5,186 173.5,158.4 148.6,144" fill="#3c6f9d"/>
+<polygon points="198.5,171.6 173.5,186 173.5,158.4 198.5,144" fill="#2c5074"/>
+<polygon points="173.5,129.6 198.5,144 173.5,158.4 148.6,144" fill="#5db0f2"/>
+<g class="add1">
+<polygon points="188.1,194.4 213,208.8 213,181.2 188.1,166.8" fill="#3c6f9d"/>
+<polygon points="238,194.4 213,208.8 213,181.2 238,166.8" fill="#2c5074"/>
+<polygon points="213,152.4 238,166.8 213,181.2 188.1,166.8" fill="#5db0f2"/></g>
+<path d="M300,44h164v16h-164z" fill="#223c5a"/>
+<g class="cpu">
+<path d="M300,44h164v16h-164z" fill="#29b382"/>
+<path class="hot" opacity="0" d="M300,44h164v16h-164z" fill="#f05d3e"/></g>
+<path d="M398,39v26" stroke="#e9eefb" stroke-width="2.5"/>
+<text x="300" y="33" text-anchor="start" font-size="15" fill="#e9eefb">CPU</text>
+<text x="464" y="33" text-anchor="end" font-size="14" fill="#4d91c9">target 60%</text>
+<text x="73.8" y="31.2" text-anchor="middle" font-size="15" fill="#e9eefb">Users</text>
+<text x="136.1" y="57.2" text-anchor="middle" font-size="15" fill="#1de9e6">ALB</text>
+<text x="380" y="203.6" text-anchor="start" font-size="15" fill="#5db0f2">AZ-a</text>
+<text x="309.4" y="244.4" text-anchor="start" font-size="15" fill="#5db0f2">AZ-b</text>
+<g class="say0" opacity="0">
+<text x="24" y="284" text-anchor="start" font-size="16" fill="#e9eefb">2 servers</text></g>
+<g class="say1" opacity="0">
+<text x="24" y="284" text-anchor="start" font-size="16" fill="#f05d3e">CPU too high: add servers</text></g>
+<g class="say2">
+<text x="24" y="284" text-anchor="start" font-size="16" fill="#29b382">4 servers share the load</text></g>
+<g class="say3" opacity="0">
+<text x="24" y="284" text-anchor="start" font-size="16" fill="#f05d3e">Health check failed</text></g>
+<g class="say4" opacity="0">
+<text x="24" y="284" text-anchor="start" font-size="16" fill="#29b382">Replaced</text></g>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Lambda uses a short-lived IAM token to reach a private RDS database" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>Lambda to a private RDS with IAM</title>
+<desc>aws lambda rds iam token private vpc event driven</desc>
+<style>
+@keyframes ld9a{0%,58%{opacity:0}60%,92%{opacity:1}94%,100%{opacity:0}}
+@keyframes ld9b{0%,6%{opacity:0;transform:none}10%{opacity:1;transform:none}30%,36%{opacity:1;transform:translate(-128px,104px)}40%{opacity:1;transform:translate(-72px,152px)}58%{opacity:1;transform:translate(74px,152px)}62%,100%{opacity:0;transform:translate(86px,152px)}}
+</style>
+<rect x="34" y="98" width="412" height="166" fill="#192b37" stroke="#5cae95" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="240" y="124" text-anchor="middle" font-size="15" fill="#7ef0c4">Private subnets</text>
+<polygon points="70.2,186.2 112,210.3 112,162 70.2,137.9" fill="#4f9482"/>
+<polygon points="153.8,186.2 112,210.3 112,162 153.8,137.9" fill="#396863"/>
+<polygon points="112,113.7 153.8,137.9 112,162 70.2,137.9" fill="#7ef0c4"/>
+<text transform="matrix(.866 .5 0 1 91.1 186.6)" text-anchor="middle" font-size="37.7" fill="#0e1527">&#955;</text>
+<path d="M318.9,153V207.6A47.1,27.2 0 0 0 413.1,207.6V153Z" fill="#36628c"/>
+<path d="M318.9,171.2A47.1,27.2 0 0 0 413.1,171.2" fill="none" stroke="#5199d4" stroke-width="2"/>
+<path d="M318.9,189.4A47.1,27.2 0 0 0 413.1,189.4" fill="none" stroke="#5199d4" stroke-width="2"/>
+<ellipse cx="366" cy="153" rx="47.1" ry="27.2" fill="#5db0f2"/>
+<g style="animation:ld9a 6s linear 0s infinite" opacity="0">
+<path d="M318.9,153V207.6A47.1,27.2 0 0 0 413.1,207.6V153Z" fill="#468276"/>
+<path d="M318.9,171.2A47.1,27.2 0 0 0 413.1,171.2" fill="none" stroke="#6dcfac" stroke-width="2"/>
+<path d="M318.9,189.4A47.1,27.2 0 0 0 413.1,189.4" fill="none" stroke="#6dcfac" stroke-width="2"/>
+<ellipse cx="366" cy="153" rx="47.1" ry="27.2" fill="#7ef0c4"/></g>
+<path d="M168,196H312" stroke="#4c8d7d" stroke-width="2.5" stroke-dasharray="3 7"/>
+<path d="M206,22h68v42h-68z" fill="#937044"/>
+<text x="240" y="49" text-anchor="middle" font-size="18" fill="#e9eefb">IAM</text>
+<g style="animation:ld9b 6s ease-in-out 0s infinite">
+<circle cx="240" cy="44" r="15" fill="#ffba5c"/>
+<circle cx="240" cy="44" r="6" fill="#0e1527"/></g>
+<text x="288" y="49" text-anchor="start" font-size="15" fill="#e9eefb">15-minute token</text>
+<text x="366" y="254" text-anchor="middle" font-size="15" fill="#e9eefb">RDS</text>
+<text x="112" y="254" text-anchor="middle" font-size="15" fill="#e9eefb">Lambda</text>
+</svg>

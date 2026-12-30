@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Kubernetes pods upgrade from version 1 to version 2 one at a time" font-family="monospace" font-weight="600" style="background:#0e1527">
+<title>Rolling upgrade</title>
+<desc>kubernetes rolling upgrade update rollout zero downtime eks deployment</desc>
+<style>
+@keyframes ld12a{0%,8%{opacity:1;transform:none}13%,96%{opacity:0;transform:translate(0px,18px)}100%{opacity:1;transform:none}}
+@keyframes ld12b{0%,11%{opacity:0;transform:translate(0px,-45px)}18%,95%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld12c{0%,20%{opacity:1;transform:none}25%,96%{opacity:0;transform:translate(0px,18px)}100%{opacity:1;transform:none}}
+@keyframes ld12d{0%,23%{opacity:0;transform:translate(0px,-45px)}30%,95%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld12e{0%,32%{opacity:1;transform:none}37%,96%{opacity:0;transform:translate(0px,18px)}100%{opacity:1;transform:none}}
+@keyframes ld12f{0%,35%{opacity:0;transform:translate(0px,-45px)}42%,95%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld12g{0%,44%{opacity:1;transform:none}49%,96%{opacity:0;transform:translate(0px,18px)}100%{opacity:1;transform:none}}
+@keyframes ld12h{0%,47%{opacity:0;transform:translate(0px,-45px)}54%,95%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld12i{0%,56%{opacity:1;transform:none}61%,96%{opacity:0;transform:translate(0px,18px)}100%{opacity:1;transform:none}}
+@keyframes ld12j{0%,59%{opacity:0;transform:translate(0px,-45px)}66%,95%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+@keyframes ld12k{0%,68%{opacity:1;transform:none}73%,96%{opacity:0;transform:translate(0px,18px)}100%{opacity:1;transform:none}}
+@keyframes ld12l{0%,71%{opacity:0;transform:translate(0px,-45px)}78%,95%{opacity:1;transform:none}100%{opacity:0;transform:none}}
+</style>
+<polygon points="100.5,170 282.4,275 282.4,266 100.5,161" fill="#174b46"/>
+<polygon points="401.9,206 282.4,275 282.4,266 401.9,197" fill="#122e36"/>
+<polygon points="220,92 401.9,197 282.4,266 100.5,161" fill="#153e3f"/>
+<g style="animation:ld12a 8s ease-in-out 0s infinite" opacity="0">
+<polygon points="183.6,131 220,152 220,122 183.6,101" fill="#19574d"/>
+<polygon points="256.4,131 220,152 220,122 256.4,101" fill="#164140"/>
+<polygon points="220,80 256.4,101 220,122 183.6,101" fill="#207c62"/></g>
+<g style="animation:ld12b 8s ease-in-out 0s infinite">
+<polygon points="183.6,131 220,152 220,114.5 183.6,93.5" fill="#4f9482"/>
+<polygon points="256.4,131 220,152 220,114.5 256.4,93.5" fill="#396863"/>
+<polygon points="220,72.5 256.4,93.5 220,114.5 183.6,93.5" fill="#7ef0c4"/></g>
+<g style="animation:ld12c 8s ease-in-out 0s infinite" opacity="0">
+<polygon points="238.2,162.5 274.6,183.5 274.6,153.5 238.2,132.5" fill="#19574d"/>
+<polygon points="310.9,162.5 274.6,183.5 274.6,153.5 310.9,132.5" fill="#164140"/>
+<polygon points="274.6,111.5 310.9,132.5 274.6,153.5 238.2,132.5" fill="#207c62"/></g>
+<g style="animation:ld12d 8s ease-in-out 0s infinite">
+<polygon points="238.2,162.5 274.6,183.5 274.6,146 238.2,125" fill="#4f9482"/>
+<polygon points="310.9,162.5 274.6,183.5 274.6,146 310.9,125" fill="#396863"/>
+<polygon points="274.6,104 310.9,125 274.6,146 238.2,125" fill="#7ef0c4"/></g>
+<g style="animation:ld12e 8s ease-in-out 0s infinite" opacity="0">
+<polygon points="292.7,194 329.1,215 329.1,185 292.7,164" fill="#19574d"/>
+<polygon points="365.5,194 329.1,215 329.1,185 365.5,164" fill="#164140"/>
+<polygon points="329.1,143 365.5,164 329.1,185 292.7,164" fill="#207c62"/></g>
+<g style="animation:ld12f 8s ease-in-out 0s infinite">
+<polygon points="292.7,194 329.1,215 329.1,177.5 292.7,156.5" fill="#4f9482"/>
+<polygon points="365.5,194 329.1,215 329.1,177.5 365.5,156.5" fill="#396863"/>
+<polygon points="329.1,135.5 365.5,156.5 329.1,177.5 292.7,156.5" fill="#7ef0c4"/></g>
+<g style="animation:ld12g 8s ease-in-out 0s infinite" opacity="0">
+<polygon points="131.7,161 168,182 168,152 131.7,131" fill="#19574d"/>
+<polygon points="204.4,161 168,182 168,152 204.4,131" fill="#164140"/>
+<polygon points="168,110 204.4,131 168,152 131.7,131" fill="#207c62"/></g>
+<g style="animation:ld12h 8s ease-in-out 0s infinite">
+<polygon points="131.7,161 168,182 168,144.5 131.7,123.5" fill="#4f9482"/>
+<polygon points="204.4,161 168,182 168,144.5 204.4,123.5" fill="#396863"/>
+<polygon points="168,102.5 204.4,123.5 168,144.5 131.7,123.5" fill="#7ef0c4"/></g>
+<g style="animation:ld12i 8s ease-in-out 0s infinite" opacity="0">
+<polygon points="186.2,192.5 222.6,213.5 222.6,183.5 186.2,162.5" fill="#19574d"/>
+<polygon points="259,192.5 222.6,213.5 222.6,183.5 259,162.5" fill="#164140"/>
+<polygon points="222.6,141.5 259,162.5 222.6,183.5 186.2,162.5" fill="#207c62"/></g>
+<g style="animation:ld12j 8s ease-in-out 0s infinite">
+<polygon points="186.2,192.5 222.6,213.5 222.6,176 186.2,155" fill="#4f9482"/>
+<polygon points="259,192.5 222.6,213.5 222.6,176 259,155" fill="#396863"/>
+<polygon points="222.6,134 259,155 222.6,176 186.2,155" fill="#7ef0c4"/></g>
+<g style="animation:ld12k 8s ease-in-out 0s infinite" opacity="0">
+<polygon points="240.8,224 277.2,245 277.2,215 240.8,194" fill="#19574d"/>
+<polygon points="313.5,224 277.2,245 277.2,215 313.5,194" fill="#164140"/>
+<polygon points="277.2,173 313.5,194 277.2,215 240.8,194" fill="#207c62"/></g>
+<g style="animation:ld12l 8s ease-in-out 0s infinite">
+<polygon points="240.8,224 277.2,245 277.2,207.5 240.8,186.5" fill="#4f9482"/>
+<polygon points="313.5,224 277.2,245 277.2,207.5 313.5,186.5" fill="#396863"/>
+<polygon points="277.2,165.5 313.5,186.5 277.2,207.5 240.8,186.5" fill="#7ef0c4"/></g>
+<text x="24" y="44" text-anchor="start" font-size="15" fill="#e9eefb">Rolling upgrade</text>
+<text x="24" y="68" text-anchor="start" font-size="17" fill="#207c62">v1</text>
+<text x="52" y="68" text-anchor="start" font-size="17" fill="#7ef0c4">to v2</text>
+<text x="24" y="270" text-anchor="start" font-size="15" fill="#7ef0c4">0 requests dropped</text>
+</svg>
